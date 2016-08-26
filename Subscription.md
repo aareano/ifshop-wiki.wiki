@@ -5,4 +5,4 @@ When you add the app to your store, ifshop will give you a 24 hour trial period 
 * You _will_ be able to view your rule activity as it existed previous to the end of your trial period.
 * You _will_ be able to change your subscription status
 
-Subscriptions are described on the subscription page, accessed via the navigation drawer. Once you subscribe, you'll be billed $30/monthly until you cancel your subscription. While your subscription is active, you'll have access to the full feature set of ifshop.
+Upon subscription, you will receive a bill through shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
