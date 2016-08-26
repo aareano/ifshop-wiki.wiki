@@ -1,1 +1,11 @@
-asdf
+The Rule Activity page is the place to view all of your rules' occurrences. Rules are paired with the events that triggered them so that you can see exactly what the details of the event were when it triggered the rule.
+
+_Important: The event snapshot that you see was taken before the rule was executed, so any changes that the rule made will not appear there._
+
+A few of the important details are shown in the event card with the full nitty-gritty details of the event at the bottom in JSON form. If there's something you'd like to see in the event card, let me know and I'll fix that up for you!
+
+The text field at the bottom of each event card is the [http://www.w3schools.com/json/](JSON) data put together by Shopify when the event occurred. It's hard to read in a single line, so feel free to head over to your favorite [JSON beautifier](https://www.google.com/#q=JSON%20beautifier&rct=j) to make it more readable.
+
+If the event includes line items, they will be displayed and linked to the product in your shop.
+
+![Rule Activity Page](https://github.com/aareano/ifshop-wiki/raw/master/screenshots/activity.png)
