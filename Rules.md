@@ -8,7 +8,10 @@ To create a rule, use the new rule card located at the top of any [rule summary 
 
 ![Rule Page](https://github.com/aareano/ifshop-wiki/raw/master/screenshots/rule.png)
 
-This page can be used to craft and mold the rule to your liking. Titles are useful for recognizing a rule at a glance. Next, conditions are what make ifshop really useful. Instead of taking an action on every broadly sweeping event (like order creation), you can focus in an pinpoint the events you really care about. The rule's action lives at the bottom of the card. There's an information icon next to the action phrase to give you hints about how to use the action.
+This page can be used to craft and mold the rule to your liking.
+* Titles are useful for recognizing a rule at a glance.
+* Events are customized with conditions. Conditions are what make ifshop really useful. Instead of taking an action on every broadly sweeping event (like order creation), you can focus in an pinpoint the events you really care about.
+* The rule's action lives at the bottom of the card. There's an information icon next to the action phrase to give you hints about how to use the action.
 
 And the very bottom is [a menu](https://design.google.com/icons/#ic_more_vert) that allows you to delete the rule and edit the rule's ifshop tags.
 
