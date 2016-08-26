@@ -1,4 +1,4 @@
-Moving around the app is pretty intuitive.
+There aren't a lot of tricks to moving around the app.
 
 There's a navigation drawer located on the left side - click on the [menu icon](https://design.google.com/icons/#ic_menu) in the top-left corner to toggle it open and closed.
 
