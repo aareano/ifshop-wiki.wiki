@@ -1,4 +1,4 @@
-When you add the app to your store, ifshop will give you a 24 hour trial period during which you have access to the full feature set. When those 24 hours are up, nothing in the app will be read-only. This means:
+When you add the app to your store, ifshop will give you a 24 hour trial period during which you have access to the full feature set. When those 24 hours are up, the app will be read-only. This means:
 * You won't be able to create new rules
 * You won't be able to edit existing rules
 * You won't be able to edit ifshop tags
