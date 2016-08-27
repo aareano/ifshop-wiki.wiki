@@ -10,7 +10,7 @@ Rules here are grouped by category of event (i.e. carts, customers, orders, etc.
 
 _Neat: event categories track exactly with [Shopify's webhook categories](https://help.shopify.com/api/reference/webhook)_
 
-Each rule card will show its if-this-then-that statement, as well as when it was last edited and active. The card will also show what ifshop tags have been applied to it (this screenshot unhelpfully shows no ifshop tags).
+Each rule card will show its if-this-then-that statement, as well as when it was last edited and active. The card will also show what [ifshop rule tags](https://github.com/aareano/ifshop-wiki/wiki/ifshop-Rule-Tags) have been applied to it.
 
 _Definition: A rule's "last active" date was when it was last triggered by its event._
 
