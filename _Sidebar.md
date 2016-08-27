@@ -11,5 +11,3 @@ ifshop
 - [[ifshop Rule Tags]]
 - [[Subscription]]
 - [[Roadmap]]
-
-ifshop Rule Tags
