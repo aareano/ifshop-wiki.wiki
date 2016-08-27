@@ -1,3 +1,5 @@
+![ifshop logo](https://github.com/aareano/ifshop-wiki/blob/master/screenshots/ifshop-logo.png)
+
 ifshop
 ===============
 
