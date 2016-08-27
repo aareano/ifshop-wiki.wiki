@@ -8,7 +8,8 @@ ifshop
 - [[Rules]]
 - [[Rule Summary Pages]]
 - [[Rule Activity History]]
+- [[ifshop Rule Tags]]
 - [[Subscription]]
 - [[Roadmap]]
 
-
+ifshop Rule Tags
