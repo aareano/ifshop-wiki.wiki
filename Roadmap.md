@@ -12,4 +12,6 @@ Here are some things on our roadmap:
 
 ---
 
-[Drop us a line](mailto:contact@ifshop.io) if you think of a use case that we haven't covered.
+[Drop us a line](mailto:contact@ifshop.io) if you think of a use case that we haven't covered.---
+
+Known bugs:
