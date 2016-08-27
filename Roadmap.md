@@ -10,4 +10,6 @@ Here are some things on our roadmap:
 * More events:
   * Events based on time (e.g. a weekly or daily event cycle)
 
+---
+
 [Drop us a line](mailto:contact@ifshop.io) if you think of a use case that we haven't covered.
