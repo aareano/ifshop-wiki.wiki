@@ -1,5 +1,7 @@
 Many rules scattered about can become cumbersome - to prevent that, we have tags that you can apply to the rules themselves for increased organization.
 
+_Important: These tags are strictly for use internal to ifshop - they will have no affect on your store, or anything else outside of ifshop._
+
 ifshop rule tags are most often seen as grey-colored pills - see the bottom of the rule card to the left of the pop-up.
 
 ![ifshop rule tags](https://github.com/aareano/ifshop-wiki/blob/master/screenshots/rule-tags.png)
