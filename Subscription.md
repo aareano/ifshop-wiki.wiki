@@ -7,4 +7,6 @@ When you add the app to your store, ifshop will give you a 24 hour trial period 
 
 Before or after your trial period ends, you can easily begin a subscription by heading over to the subscription page using the left-hand navigation drawer. This will ensure that your ifshop service will continue.
 
+![Subscription Screenshot](https://github.com/aareano/ifshop-wiki/raw/master/screenshots/subscription.png)
+
 Upon subscription, you will receive a bill through shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
