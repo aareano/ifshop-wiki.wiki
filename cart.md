@@ -1,4 +1,4 @@
-**this drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart).**
+this drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart), but does not have `cart.attributes`.
 
 * [cart.item_count](https://github.com/aareano/ifshop-wiki/wiki/address/#cartitem_count)
 * [cart.items](https://github.com/aareano/ifshop-wiki/wiki/address/#cartitems)
