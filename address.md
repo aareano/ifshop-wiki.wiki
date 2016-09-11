@@ -24,7 +24,7 @@ Returns the values of the First Name and Last Name fields of the address.
 _Input_
 
 ```
-Hello, {{ billing_address.name }}
+Hello, {{ address.name }}
 ```
 
 _Output_
@@ -66,7 +66,7 @@ Returns the combined values of the Address1 and Address2 fields of the address.
 _Input_
 
 ```
-{{ shipping_address.street }}
+{{ address.street }}
 ```
 
 _Output_
@@ -94,7 +94,7 @@ Returns the value of the City field of the address.
 Returns the value of the Province/State field of the address.
 
 Input
-{{ billing_address.province }}
+{{ address.province }}
 Output
 Ontario
 ***
@@ -105,7 +105,7 @@ Returns the abbreviated value of the Province/State field of the address.
 
 _Input_
 ```
-{{ billing_address.province_code }}
+{{ address.province_code }}
 ```
 
 _Output_
@@ -127,7 +127,7 @@ Returns the value of the Country field of the address.
 
 _Input_
 ```
-{{ shipping_address.country }}
+{{ address.country }}
 ```
 
 _Output_
@@ -141,7 +141,7 @@ Returns the value of the Country field of the address in ISO 3166-2 standard for
 
 _Input_
 ```
-{{ shipping_address.country_code }}
+{{ address.country_code }}
 ```
 
 _Output_
