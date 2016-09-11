@@ -1,4 +1,12 @@
-this drop is **identical** to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
+This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
+
+#### missing properties
+_none_
+
+#### additional properties
+_none_
+
+***
 
 * [address.address1](https://github.com/aareano/ifshop-wiki/wiki/address/#addressaddress1)
 * [address.address2](https://github.com/aareano/ifshop-wiki/wiki/address/#addressaddress2)

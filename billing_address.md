@@ -1,4 +1,12 @@
-ifshop's address drop is **identical** to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
+This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
+
+#### missing properties
+_none_
+
+#### additional properties
+_none_
+
+***
 
 * [billing_address.address1](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress1)
 * [billing_address.address2](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress2)
