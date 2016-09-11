@@ -21,7 +21,6 @@ Actions
 Liquid
 ===============
 - [[address]]
-- [[base]]
 - [[billing_address]]
 - [[cart]]
 - [[checkout]]
