@@ -14,5 +14,6 @@ ifshop
 
 Actions
 ===============
-- [[Send an email]]
+- [[Tagging]]
+- [[Email]]
 
