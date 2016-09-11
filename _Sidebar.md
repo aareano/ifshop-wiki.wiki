@@ -11,3 +11,8 @@ ifshop
 - [[ifshop Rule Tags]]
 - [[Subscription]]
 - [[Roadmap]]
+
+Actions
+===============
+- [[Send an email]]
+
