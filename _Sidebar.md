@@ -9,6 +9,7 @@ ifshop
 - [[Rule Summary Pages]]
 - [[Rule Activity History]]
 - [[ifshop Rule Tags]]
+- [[Liquid Support]]
 - [[Subscription]]
 - [[Roadmap]]
 
