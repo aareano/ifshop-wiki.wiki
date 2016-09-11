@@ -17,7 +17,7 @@ ifshop's address drop is identical to [Shopify's](https://help.shopify.com/theme
 
 ***
 
-`address.name`
+#### `address.name`
 
 Returns the values of the First Name and Last Name fields of the address.
 
@@ -35,31 +35,31 @@ Hello, Bob Biller
 
 ***
 
-`address.first_name`
+#### `address.first_name`
 
 Returns the value of the First Name field of the address.
 
 ***
 
-`address.last_name`
+#### `address.last_name`
 
 Returns the value of the Last Name field of the address.
 
 ***
 
-`address.address1`
+#### `address.address1`
 
 Returns the value of the Address1 field of the address.
 
 ***
 
-`address.address2`
+#### `address.address2`
 
 Returns the value of the Address2 field of the address.
 
 ***
 
-`address.street`
+#### `address.street`
 
 Returns the combined values of the Address1 and Address2 fields of the address.
 
@@ -77,19 +77,19 @@ _Output_
 
 ***
 
-`address.company`
+#### `address.company`
 
 Returns the value of the Company field of the address.
 
 ***
 
-`address.city`
+#### `address.city`
 
 Returns the value of the City field of the address.
 
 ***
 
-`address.province`
+#### `address.province`
 
 Returns the value of the Province/State field of the address.
 
@@ -99,7 +99,7 @@ Output
 Ontario
 ***
 
-`address.province_code`
+#### `address.province_code`
 
 Returns the abbreviated value of the Province/State field of the address.
 
@@ -115,13 +115,13 @@ ON
 
 ***
 
-`address.zip`
+#### `address.zip`
 
 Returns the value of the Postal/Zip field of the address.
 
 ***
 
-`address.country`
+#### `address.country`
 
 Returns the value of the Country field of the address.
 
@@ -135,7 +135,7 @@ _Output_
 Canada
 ```
 
-`address.country_code`
+#### `address.country_code`
 
 Returns the value of the Country field of the address in ISO 3166-2 standard format.
 
@@ -151,6 +151,6 @@ CA
 
 ***
 
-`address.phone`
+#### `address.phone`
 
 Returns the value of the Phone field of the address.
