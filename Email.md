@@ -22,7 +22,8 @@ _Roadmap: Soon I the activity log will show whether a rule executed successfully
 #### Liquid
 
 All fields have pretty close to full support for liquid templating ([docs](https://help.shopify.com/themes/liquid)). For exact details on what's support and what isn't, here's the [spec](https://github.com/aareano/ifshop-wiki/wiki/Liquid-Support).
-For examples on email templates, check out your shop's notification settings page at Settings > Notifications.
+
+_Worthwhile: For examples on email templates, check out your shop's notification settings page at Settings > Notifications._
 
 There are a few pieces of Shopify's email liquid templating set-up that are not accessible from Shopify's API.
 The three liquid variables available in all of Shopify's email template:
