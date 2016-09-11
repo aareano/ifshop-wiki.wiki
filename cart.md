@@ -1,0 +1,42 @@
+**this drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart).**
+
+* [cart.item_count](https://github.com/aareano/ifshop-wiki/wiki/address/#cartitem_count)
+* [cart.items](https://github.com/aareano/ifshop-wiki/wiki/address/#cartitems)
+* [cart.note](https://github.com/aareano/ifshop-wiki/wiki/address/#cartnote)
+* [cart.total_price](https://github.com/aareano/ifshop-wiki/wiki/address/#carttotal_price)
+* [cart.total_weight](https://github.com/aareano/ifshop-wiki/wiki/address/#carttotal_weight)
+
+
+#### `cart.item_count`
+
+Returns the number of items inside the cart.
+
+Input
+{{ cart.item_count }} {{ cart.item_count | pluralize: 'Item', 'Items' }} ({{ cart.total_price | money }})
+Output
+25 Items ($53.00)
+#### `cart.items`
+
+Returns all of the line items in the cart.
+
+#### `cart.note`
+
+The note on the cart.
+
+_Input_
+```
+{{ note }}
+```
+
+_Output_
+```
+Hope you like the gift, Kylea!
+```
+
+#### `cart.total_price`
+
+Returns the total price of all of the items in the cart.
+
+#### `cart.total_weight`
+
+Returns the total weight of all of the items in the cart.
