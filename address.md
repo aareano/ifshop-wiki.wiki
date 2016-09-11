@@ -1,19 +1,19 @@
 ifshop's address drop is identical to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
-* [address.address1](https://github.com/aareano/ifshop-wiki/wiki/address/#addressfirst_name)
-* address.address2
-* address.city
-* address.company
-* address.country
-* address.country_code
-* address.first_name
-* address.last_name
-* address.name
-* address.phone
-* address.province
-* address.province_code
-* address.street
-* address.zip
+* [address.address1](https://github.com/aareano/ifshop-wiki/wiki/address/#addressaddress1)
+* [address.address2](https://github.com/aareano/ifshop-wiki/wiki/address/#addressaddress2)
+* [address.city](https://github.com/aareano/ifshop-wiki/wiki/address/#addresscity)
+* [address.company](https://github.com/aareano/ifshop-wiki/wiki/address/#addresscompany)
+* [address.country](https://github.com/aareano/ifshop-wiki/wiki/address/#addresscountry)
+* [address.country_code](https://github.com/aareano/ifshop-wiki/wiki/address/#addresscountry_code)
+* [address.first_name](https://github.com/aareano/ifshop-wiki/wiki/address/#addressfirst_name)
+* [address.last_name](https://github.com/aareano/ifshop-wiki/wiki/address/#addresslast_name)
+* [address.name](https://github.com/aareano/ifshop-wiki/wiki/address/#addressname)
+* [address.phone](https://github.com/aareano/ifshop-wiki/wiki/address/#addressphone)
+* [address.province](https://github.com/aareano/ifshop-wiki/wiki/address/#addressprovince)
+* [address.province_code](https://github.com/aareano/ifshop-wiki/wiki/address/#addressprovince_code)
+* [address.street](https://github.com/aareano/ifshop-wiki/wiki/address/#addressstreet)
+* [address.zip](https://github.com/aareano/ifshop-wiki/wiki/address/#addresszip)
 
 ***
 
