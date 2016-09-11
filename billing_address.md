@@ -1,23 +1,23 @@
 ifshop's address drop is identical to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
-* [address.address1](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress1)
-* [address.address2](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress2)
-* [address.city](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscity)
-* [address.company](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscompany)
-* [address.country](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscountry)
-* [address.country_code](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscountry_code)
-* [address.first_name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressfirst_name)
-* [address.last_name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresslast_name)
-* [address.name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressname)
-* [address.phone](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressphone)
-* [address.province](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressprovince)
-* [address.province_code](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressprovince_code)
-* [address.street](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressstreet)
-* [address.zip](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresszip)
+* [billing_address.address1](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress1)
+* [billing_address.address2](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressaddress2)
+* [billing_address.city](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscity)
+* [billing_address.company](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscompany)
+* [billing_address.country](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscountry)
+* [billing_address.country_code](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresscountry_code)
+* [billing_address.first_name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressfirst_name)
+* [billing_address.last_name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresslast_name)
+* [billing_address.name](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressname)
+* [billing_address.phone](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressphone)
+* [billing_address.province](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressprovince)
+* [billing_address.province_code](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressprovince_code)
+* [billing_address.street](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addressstreet)
+* [billing_address.zip](https://github.com/aareano/ifshop-wiki/wiki/billing_address/#addresszip)
 
 ***
 
-#### `address.name`
+#### `billing_address.name`
 
 Returns the values of the First Name and Last Name fields of the address.
 
@@ -35,31 +35,31 @@ Hello, Bob Biller
 
 ***
 
-#### `address.first_name`
+#### `billing_address.first_name`
 
 Returns the value of the First Name field of the address.
 
 ***
 
-#### `address.last_name`
+#### `billing_address.last_name`
 
 Returns the value of the Last Name field of the address.
 
 ***
 
-#### `address.address1`
+#### `billing_address.address1`
 
 Returns the value of the Address1 field of the address.
 
 ***
 
-#### `address.address2`
+#### `billing_address.address2`
 
 Returns the value of the Address2 field of the address.
 
 ***
 
-#### `address.street`
+#### `billing_address.street`
 
 Returns the combined values of the Address1 and Address2 fields of the address.
 
@@ -77,19 +77,19 @@ _Output_
 
 ***
 
-#### `address.company`
+#### `billing_address.company`
 
 Returns the value of the Company field of the address.
 
 ***
 
-#### `address.city`
+#### `billing_address.city`
 
 Returns the value of the City field of the address.
 
 ***
 
-#### `address.province`
+#### `billing_address.province`
 
 Returns the value of the Province/State field of the address.
 
@@ -99,7 +99,7 @@ Output
 Ontario
 ***
 
-#### `address.province_code`
+#### `billing_address.province_code`
 
 Returns the abbreviated value of the Province/State field of the address.
 
@@ -115,13 +115,13 @@ ON
 
 ***
 
-#### `address.zip`
+#### `billing_address.zip`
 
 Returns the value of the Postal/Zip field of the address.
 
 ***
 
-#### `address.country`
+#### `billing_address.country`
 
 Returns the value of the Country field of the address.
 
@@ -135,7 +135,7 @@ _Output_
 Canada
 ```
 
-#### `address.country_code`
+#### `billing_address.country_code`
 
 Returns the value of the Country field of the address in ISO 3166-2 standard format.
 
@@ -151,6 +151,6 @@ CA
 
 ***
 
-#### `address.phone`
+#### `billing_address.phone`
 
 Returns the value of the Phone field of the address.
