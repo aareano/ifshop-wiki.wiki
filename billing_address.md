@@ -66,7 +66,7 @@ Returns the combined values of the Address1 and Address2 fields of the address.
 _Input_
 
 ```
-{{ shipping_address.street }}
+{{ billing_address.street }}
 ```
 
 _Output_
@@ -127,7 +127,7 @@ Returns the value of the Country field of the address.
 
 _Input_
 ```
-{{ shipping_address.country }}
+{{ billing_address.country }}
 ```
 
 _Output_
@@ -141,7 +141,7 @@ Returns the value of the Country field of the address in ISO 3166-2 standard for
 
 _Input_
 ```
-{{ shipping_address.country_code }}
+{{ billing_address.country_code }}
 ```
 
 _Output_
