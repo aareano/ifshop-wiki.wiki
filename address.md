@@ -1,6 +1,6 @@
 ifshop's address drop is identical to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
-* address.address1
+* [address.address1](https://github.com/aareano/ifshop-wiki/wiki/address/_edit#addressfirst_name)
 * address.address2
 * address.city
 * address.company
