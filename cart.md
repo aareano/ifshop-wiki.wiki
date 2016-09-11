@@ -4,6 +4,7 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * `checkout.attributes`
 
 #### additional properties
+_none
 
 ***
 
