@@ -6,18 +6,29 @@
 * [cart.total_price](https://github.com/aareano/ifshop-wiki/wiki/address/#carttotal_price)
 * [cart.total_weight](https://github.com/aareano/ifshop-wiki/wiki/address/#carttotal_weight)
 
+***
 
 #### `cart.item_count`
 
 Returns the number of items inside the cart.
 
-Input
+_Input_
+```
 {{ cart.item_count }} {{ cart.item_count | pluralize: 'Item', 'Items' }} ({{ cart.total_price | money }})
-Output
+```
+
+_Output_
+```
 25 Items ($53.00)
+```
+
+***
+
 #### `cart.items`
 
 Returns all of the line items in the cart.
+
+***
 
 #### `cart.note`
 
@@ -33,9 +44,13 @@ _Output_
 Hope you like the gift, Kylea!
 ```
 
+***
+
 #### `cart.total_price`
 
 Returns the total price of all of the items in the cart.
+
+***
 
 #### `cart.total_weight`
 
