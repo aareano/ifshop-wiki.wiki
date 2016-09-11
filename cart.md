@@ -1,4 +1,11 @@
-this drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart), but does not have `cart.attributes`.
+This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart)
+
+#### missing properties
+* `checkout.attributes`
+
+#### additional properties
+
+***
 
 * [cart.item_count](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartitem_count)
 * [cart.items](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartitems)
