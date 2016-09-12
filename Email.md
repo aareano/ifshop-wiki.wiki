@@ -90,39 +90,39 @@ See below for how variables are exposed in the email action, according to the ev
 
 ***
 
-* [a cart is created](https://github.com/aareano/ifshop-wiki/wiki/email#acartiscreated)
-* [a cart is updated](https://github.com/aareano/ifshop-wiki/wiki/email#acartisupdated)
-* [a checkout is created](https://github.com/aareano/ifshop-wiki/wiki/email#acheckoutiscreated)
-* [a checkout is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#acheckoutisdeleted)
-* [a checkout is updated](https://github.com/aareano/ifshop-wiki/wiki/email#acheckoutisupdated)
-* [a collection is created](https://github.com/aareano/ifshop-wiki/wiki/email#acollectioniscreated)
-* [a product is added or removed from a collection](https://github.com/aareano/ifshop-wiki/wiki/email#aproductisaddedorremovedfromacollection)
-* [a collection is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#acollectionisdeleted)
-* [a customer group is created](https://github.com/aareano/ifshop-wiki/wiki/email#acustomergroupiscreated)
-* [a customer group is updated](https://github.com/aareano/ifshop-wiki/wiki/email#acustomergroupisupdated)
-* [a customer group is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#acustomergroupisdeleted)
-* [a customer is created](https://github.com/aareano/ifshop-wiki/wiki/email#acustomeriscreated)
-* [a customer is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#acustomerisdeleted)
-* [a customer is disabled](https://github.com/aareano/ifshop-wiki/wiki/email#acustomerisdisabled)
-* [a customer is enabled](https://github.com/aareano/ifshop-wiki/wiki/email#acustomerisenabled)
-* [a customer is updated](https://github.com/aareano/ifshop-wiki/wiki/email#acustomerisupdated)
-* [a fulfillment event is created](https://github.com/aareano/ifshop-wiki/wiki/email#afulfillmenteventiscreated)
-* [a fulfillment event is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#afulfillmenteventisdeleted)
-* [a fulfillment is created](https://github.com/aareano/ifshop-wiki/wiki/email#afulfillmentiscreated)
-* [a fulfillment is updated](https://github.com/aareano/ifshop-wiki/wiki/email#afulfillmentisupdated)
-* [an order is created](https://github.com/aareano/ifshop-wiki/wiki/email#anorderiscreated)
-* [an order is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#anorderisdeleted)
-* [an order is updated](https://github.com/aareano/ifshop-wiki/wiki/email#anorderisupdated)
-* [an order is paid](https://github.com/aareano/ifshop-wiki/wiki/email#anorderispaid)
-* [an order is cancelled](https://github.com/aareano/ifshop-wiki/wiki/email#anorderiscancelled)
-* [an order is fulfilled](https://github.com/aareano/ifshop-wiki/wiki/email#anorderisfulfilled)
-* [an order is partiallyfulfilled](https://github.com/aareano/ifshop-wiki/wiki/email#anorderispartiallyfulfilled)
-* [an order transaction is created](https://github.com/aareano/ifshop-wiki/wiki/email#anordertransactioniscreated)
-* [a product is created](https://github.com/aareano/ifshop-wiki/wiki/email#aproductiscreated)
-* [a product is updated](https://github.com/aareano/ifshop-wiki/wiki/email#aproductisupdated)
-* [a product is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#aproductisdeleted)
-* [a refund is created](https://github.com/aareano/ifshop-wiki/wiki/email#arefundiscreated)
-* [a shop is updated](https://github.com/aareano/ifshop-wiki/wiki/email#ashopisupdated)
+* [a cart is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-cart-is-created)
+* [a cart is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-cart-is-updated)
+* [a checkout is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-checkout-is-created)
+* [a checkout is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-checkout-is-deleted)
+* [a checkout is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-checkout-is-updated)
+* [a collection is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-collection-is-created)
+* [a product is added or removed from a collection](https://github.com/aareano/ifshop-wiki/wiki/email#a-product-is-added-or-removed-from-a-collection)
+* [a collection is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-collection-is-deleted)
+* [a customer group is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-group-is-created)
+* [a customer group is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-group-is-updated)
+* [a customer group is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-group-is-deleted)
+* [a customer is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-is-created)
+* [a customer is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-is-deleted)
+* [a customer is disabled](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-is-disabled)
+* [a customer is enabled](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-is-enabled)
+* [a customer is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-is-updated)
+* [a fulfillment event is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-fulfillment-event-is-created)
+* [a fulfillment event is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-fulfillment-event-is-deleted)
+* [a fulfillment is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-fulfillment-is-created)
+* [a fulfillment is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-fulfillment-is-updated)
+* [an order is created](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-created)
+* [an order is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-deleted)
+* [an order is updated](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-updated)
+* [an order is paid](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-paid)
+* [an order is cancelled](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-cancelled)
+* [an order is fulfilled](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-fulfilled)
+* [an order is partiallyfulfilled](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-is-partiallyfulfilled)
+* [an order transaction is created](https://github.com/aareano/ifshop-wiki/wiki/email#an-order-transaction-is-created)
+* [a product is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-product-is-created)
+* [a product is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-product-is-updated)
+* [a product is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-product-is-deleted)
+* [a refund is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-refund-is-created)
+* [a shop is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-shop-is-updated)
 
 ***
 
@@ -186,21 +186,21 @@ _Warning: There is extremely limited availability of data for events that have t
 
 ***
 
-#### a customer_group is created
+#### a customer group is created
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
-#### a customer_group is updated
+#### a customer group is updated
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
-#### a customer_group is deleted
+#### a customer group is deleted
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
@@ -242,14 +242,14 @@ _Warning: There is extremely limited availability of data for events that have t
 
 ***
 
-#### a fulfillment_event is created
+#### a fulfillment event is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
-#### a fulfillment_event is deleted
+#### a fulfillment event is deleted
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
@@ -312,14 +312,14 @@ _Warning: There is extremely limited availability of data for events that have t
 
 ***
 
-#### an order is partially_fulfilled
+#### an order is partially fulfilled
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
-#### an order_transaction is created
+#### an order transaction is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
