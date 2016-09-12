@@ -16,6 +16,10 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### missing properties
 _none_
 
+#### missing Shopify email properties
+* `order.id`
+* `order.order_name`
+
 ***
 
 * [order.billing_address](https://github.com/aareano/ifshop-wiki/wiki/order#orderbilling_address)
