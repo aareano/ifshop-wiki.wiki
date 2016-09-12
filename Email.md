@@ -19,7 +19,7 @@ Any address that is invalid will be removed from the field upon sending or previ
 The following fields must have at least one address in them for the email to be sent:
 * Reply To, To, Subject, Body
 
-_Careful: If all the the To** addresses are removed, the email will not be sent, though the entry will appear in your activity log._
+_Careful: If all the the 'To' addresses are removed, the email will not be sent, though the entry will appear in your activity log._
 
 _Roadmap: Soon I the activity log will show whether a rule executed successfully or not._
 
