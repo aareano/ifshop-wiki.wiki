@@ -404,6 +404,7 @@ Defined for the following events:
 * a fulfillment event is deleted
 * a fulfillment is created
 * a fulfillment is updated
+* a refund is created
 * an order is cancelled
 * an order is created
 * an order is deleted

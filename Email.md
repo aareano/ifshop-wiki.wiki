@@ -1,4 +1,4 @@
-The email action is available for all events except 'a refund is created'. Refund support is coming soon.
+The email action is available for all events.
 
 Emails have 6 text fields:
 * From
@@ -318,7 +318,7 @@ _Warning: There is extremely limited availability of data for events that have t
 
 #### a refund is created
 
-* [refund](https://github.com/aareano/ifshop-wiki/wiki/refund)
+* [order](https://github.com/aareano/ifshop-wiki/wiki/order)
 
 ***
 
