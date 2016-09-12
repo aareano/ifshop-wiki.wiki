@@ -31,8 +31,6 @@ Since ifshop is not hosted by shopify itself, URLs need to be [absolute instead 
 * In email sent by ifshop, you need an absolute URL:
   * \<link rel="stylesheet" type="text/css" href="https://myshop.myshopify.com/assets/notifications/styles.css">
 
-Liquid [url filters](https://help.shopify.com/themes/liquid/filters/url-filters) are not supported (yet) by ifshop.
-
 ### Liquid
 
 All fields have pretty close to full support for liquid templating ([docs](https://help.shopify.com/themes/liquid)). For exact details on what's support and what isn't, here's the [spec](https://github.com/aareano/ifshop-wiki/wiki/Liquid-Support).
@@ -41,8 +39,9 @@ _Worthwhile: Shopify put together a [tutorial](https://help.shopify.com/manual/s
 
 _Worthwhile: For examples on email templates, check out your shop's notification settings page at Settings > Notifications._
 
-There are a few pieces of Shopify's email liquid templating set-up that are not accessible from Shopify's API.
-The three liquid variables available in all of Shopify's email template:
+#### Global Shop Liquid Variables
+
+There are a few pieces of Shopify's email liquid templating set-up that are not accessible from Shopify's API, including the three global shop liquid variables that are available in all of Shopify's email template:
 * {{ shop.email_logo_url }}
 * {{ shop.email_logo_width }}
 * {{ shop.email_accent_color }}
@@ -62,7 +61,34 @@ _Roadmap: Eventually, you'll be able to add, remove and edit entries for your sh
 
 ### Liquid variables by event
 
+Depending on the event, different liquid variables are exposed for use in the email template. The most relevant drop has all of it's properties exposed directly in the template. For instance, in any customer-related event,
+all of the `customer` drop's properties are exposed directly in the template.
+
+_Input_
+```html
+<p>
+    Welcome, {{ name }}, to {{ shop.name }}!
+</p>
+<p>
+    <a href="{{ shop.url }} style="color: {{ shop.email_accent_color }}">Come visit!</a>
+</p>
+```
+
+_Output_
+```html
+<p>
+    Welcome, Sam Adams, to My Shop!
+</p>
+<p>
+    <a href="http://myshop.myshopify.com/" style="color: #90C3D4">Come visit!</a>
+</p>
+```
+
+_Note: the `shop` drop is available for _all_ events via `shop.property_name_here`._
+
 See below for how variables are exposed in the email action, according to the event.
+
+***
 
 * [a cart is created](https://github.com/aareano/ifshop-wiki/wiki/email#acartiscreated)
 * [a cart is updated](https://github.com/aareano/ifshop-wiki/wiki/email#acartisupdated)
