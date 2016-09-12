@@ -16,7 +16,7 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### missing properties
 _none_
 
-#### missing Shopify email properties
+#### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#order-fulfillment)
 The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
 * `order.id`
 * `order.order_name`
