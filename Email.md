@@ -84,7 +84,7 @@ _Output_
 </p>
 ```
 
-_Note: the `shop` drop is available for _all_ events via `shop.property_name_here`._
+_Note: the `shop` drop is available for all events via `shop.property_name_here`._
 
 See below for how variables are exposed in the email action, according to the event.
 
@@ -96,7 +96,7 @@ See below for how variables are exposed in the email action, according to the ev
 * [a checkout is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-checkout-is-deleted)
 * [a checkout is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-checkout-is-updated)
 * [a collection is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-collection-is-created)
-* [a product is added or removed from a collection](https://github.com/aareano/ifshop-wiki/wiki/email#a-product-is-added-or-removed-from-a-collection)
+* [a collection's product list changes](https://github.com/aareano/ifshop-wiki/wiki/email#a-collections-product-list-changes)
 * [a collection is deleted](https://github.com/aareano/ifshop-wiki/wiki/email#a-collection-is-deleted)
 * [a customer group is created](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-group-is-created)
 * [a customer group is updated](https://github.com/aareano/ifshop-wiki/wiki/email#a-customer-group-is-updated)
