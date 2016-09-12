@@ -13,7 +13,11 @@ Emails have 6 text fields:
 
 The following fields support multiple addresses:
 * Reply To, To, Cc, Bcc
+
 Any address that is invalid will be removed from the field upon sending or preview.
+
+The following fields must have at least one address in them for the email to be sent:
+* Reply To, To, Subject, Body
 
 _Careful: If all the the To** addresses are removed, the email will not be sent, though the entry will appear in your activity log._
 
