@@ -21,7 +21,7 @@ The following fields must have at least one address in them for the email to be 
 
 _Careful: If all the the 'To' addresses are removed, the email will not be sent, though the entry will appear in your activity log._
 
-_Roadmap: Soon I the activity log will show whether a rule executed successfully or not._
+_Roadmap: Soon the activity log will show whether a rule executed successfully or not._
 
 ### Helpful Hints
 
