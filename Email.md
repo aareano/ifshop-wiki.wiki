@@ -17,7 +17,7 @@ The following fields support multiple addresses:
 Any address that is invalid will be removed from the field upon sending or preview.
 
 The following fields must have at least one address in them for the email to be sent:
-* Reply To, To, Subject, Body
+* Reply To, To
 
 _Careful: If all the the 'To' addresses are removed, the email will not be sent, though the entry will appear in your activity log._
 
