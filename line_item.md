@@ -1,10 +1,16 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/line_item).
 
+#### additional properties
+_none_
+
 #### missing properties
 * `line_item.properties`
 
-#### additional properties
-_none_
+#### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#line-item)
+The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
+* `line_item.applied_discounts` (POS and draft orders only)
+* `line_item.custom` (Draft orders only)
+
 
 ***
 
