@@ -4,15 +4,21 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 _none_
 
 #### additional properties
-_none_
+* `fulfillment.fulfillment_events`
 
 ***
-
+* [fulfillment.fulfillment_events](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentfulfillment_events)
 * [fulfillment.fulfillment_line_items](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentfulfillment_line_items)
 * [fulfillment.item_count](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentitem_count)
 * [fulfillment.tracking_company](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_company)
 * [fulfillment.tracking_number](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_number)
 * [fulfillment.tracking_url](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_url)
+
+***
+
+#### `fulfillment.fulfillment_events`
+
+Returns an array of fulfillment events that have happened to the fulfillment.
 
 ***
 
