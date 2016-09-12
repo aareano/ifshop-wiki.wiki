@@ -8,21 +8,21 @@ _none_
 
 ***
 
-* [customer_address.address1](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressaddress1)
-* [customer_address.address2](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressaddress2)
-* [customer_address.city](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresscity)
-* [customer_address.company](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresscompany)
-* [customer_address.country](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresscountry)
-* [customer_address.country_code](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresscountry_code)
-* [customer_address.first_name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressfirst_name)
-* [customer_address.id](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressid)
-* [customer_address.last_name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresslast_name)
-* [customer_address.name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressname)
-* [customer_address.phone](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressphone)
-* [customer_address.province](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressprovince)
-* [customer_address.province_code](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressprovince_code)
-* [customer_address.street](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addressstreet)
-* [customer_address.zip](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#addresszip)
+* [customer_address.address1](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressaddress1)
+* [customer_address.address2](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressaddress2)
+* [customer_address.city](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresscity)
+* [customer_address.company](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresscompany)
+* [customer_address.country](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresscountry)
+* [customer_address.country_code](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresscountry_code)
+* [customer_address.first_name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressfirst_name)
+* [customer_address.id](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressid)
+* [customer_address.last_name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresslast_name)
+* [customer_address.name](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressname)
+* [customer_address.phone](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressphone)
+* [customer_address.province](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressprovince)
+* [customer_address.province_code](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressprovince_code)
+* [customer_address.street](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addressstreet)
+* [customer_address.zip](https://github.com/aareano/ifshop-wiki/wiki/customer_address/#customer_addresszip)
 
 ***
 

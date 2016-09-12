@@ -27,7 +27,7 @@ Liquid
 - [[collection]]
 - [[customer]]
 - [[customer_address]]
-- [[customer_default_address]]
+- [[default_address]]
 - [[customer_group]]
 - [[discount]]
 - [[fulfillment]]
