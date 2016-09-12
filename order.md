@@ -1,8 +1,5 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
-#### missing properties
-_none_
-
 #### additional properties
 * `order.discounts_amount`
 * `order.discounts_savings`
@@ -15,6 +12,11 @@ _none_
 * `order.shipping_method`
 * `order.shop`
 * `order.transaction`
+
+#### missing properties
+_none_
+
+***
 
 * [order.billing_address](https://github.com/aareano/ifshop-wiki/wiki/order#orderbilling_address)
 * [order.cancel_reason](https://github.com/aareano/ifshop-wiki/wiki/order#ordercancel_reason)
