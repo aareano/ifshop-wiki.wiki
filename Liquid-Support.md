@@ -1,2 +1,27 @@
-Drops that have identical properties to Shopify's will have the following statement at the top of the page:
-* "**this drop is identical to Shopify's.**"
+Liquid is a templating system designed and maintained by Shopify. ifshop has mirrored Shopify's use of Liquid almost exactly.
+
+The basics of Liquid are explained [here](https://help.shopify.com/themes/liquid/basics). The tags, objects (referred to as "drops" in ifshop's documentation), and filters described in the docs are mirrored in ifshop with the following exceptions:
+
+The following filters are not (yet) supported by ifshop:
+* `asset_url`
+* `asset_img_url`
+* `file_url`
+* `file_img_url`
+* `customer_login_link`
+* `global_asset_url`
+* `img_url`
+* `link_to`
+* `link_to_vendor`
+* `link_to_type`
+* `link_to_tag`
+* `link_to_add_tag`
+* `link_to_remove_tag`
+* `payment_type_img_url`
+* `product_img_url`
+* `collection_img_url`
+* `shopify_asset_url`
+* `url_for_type`
+* `url_for_vendor`
+* `within`
+
+The drops that are supported will have an entry in the ifshop documentation in the "Liquid" section. If there is not a page for a particular drop it is not supported, at least for the time being.
