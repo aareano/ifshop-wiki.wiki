@@ -30,14 +30,12 @@ _none_
 Returns the values of the First Name and Last Name fields of the address.
 
 _Input_
-
-```
+```html
 Hello, {{ billing_address.name }}
 ```
 
 _Output_
-
-```
+```html
 Hello, Bob Biller
 ```
 
@@ -72,14 +70,12 @@ Returns the value of the Address2 field of the address.
 Returns the combined values of the Address1 and Address2 fields of the address.
 
 _Input_
-
-```
+```html
 {{ billing_address.street }}
 ```
 
 _Output_
-
-```
+```html
 126 York St, Shopify Office
 ```
 
@@ -101,10 +97,15 @@ Returns the value of the City field of the address.
 
 Returns the value of the Province/State field of the address.
 
-Input
+_Input_
+```html
 {{ billing_address.province }}
-Output
+```
+_Output_
+```html
 Ontario
+```
+
 ***
 
 #### `billing_address.province_code`
@@ -112,12 +113,12 @@ Ontario
 Returns the abbreviated value of the Province/State field of the address.
 
 _Input_
-```
+```html
 {{ billing_address.province_code }}
 ```
 
 _Output_
-```
+```html
 ON
 ```
 
@@ -134,12 +135,12 @@ Returns the value of the Postal/Zip field of the address.
 Returns the value of the Country field of the address.
 
 _Input_
-```
+```html
 {{ billing_address.country }}
 ```
 
 _Output_
-```
+```html
 Canada
 ```
 
@@ -148,12 +149,12 @@ Canada
 Returns the value of the Country field of the address in ISO 3166-2 standard format.
 
 _Input_
-```
+```html
 {{ billing_address.country_code }}
 ```
 
 _Output_
-```
+```html
 CA
 ```
 

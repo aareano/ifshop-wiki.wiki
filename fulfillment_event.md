@@ -50,19 +50,7 @@ The package was just delivered.
 
 #### `fulfillment_event.happened_at`
 
-Returns the date and time when the fulfillment event occurred.
-
-_Input_
-
-```html
-{{ fulfillment_event.happened_at }}
-```
-
-_Output_
-
-```html
-12:00:00 AM, 01/01/16
-```
+Returns the timestamp when the fulfillment event occurred. Use the date filter to format the timestamp.
 
 ***
 
@@ -110,16 +98,4 @@ Returns the geographic coordinate specifying the east/west location of a fulfill
 
 #### `fulfillment_event.estimated_delivery_at`
 
-Returns the date and time when the fulfillment is estimated to be delivered.
-
-_Input_
-
-```html
-{{ fulfillment_event.estimated_delivery_at }}
-```
-
-_Output_
-
-```html
-12:00:00 AM, 01/01/16
-```
+Returns the timestamp when the fulfillment is estimated to be delivered. Use the date filter to format the timestamp.

@@ -10,7 +10,6 @@ _none_
 
 * [collection.all_products_count](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionall_products_count)
 * [collection.all_tags](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionall_tags)
-* [collection.all_tags](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionall_tags)
 * [collection.all_types](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionall_types)
 * [collection.all_vendors](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionall_vendors)
 * [collection.current_type](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectioncurrent_type)
@@ -34,9 +33,7 @@ _none_
 
 #### `collection.all_tags`
 
-Returns a list of all product tags in a collection. collection.all_tags will return the full list of tags even when the collection view is filtered.
-
-In comparison, `collection.tags` returns all tags for a collection for the current view. For example, if a collection is filtered by tag, collection.tags returns only the tags that match the current filter.
+Returns an array of all product tags in the collection.
 
 ***
 

@@ -52,7 +52,7 @@ Returns the size of `customer_group.customers`, or nil, if `customer_group.custo
 
 #### `customer_group.all_customers_tags`
 
-Returns a comma-separated string of all customer tags in the customer group.
+Returns an array of all customer tags in the customer group.
 
 _Input_
 
