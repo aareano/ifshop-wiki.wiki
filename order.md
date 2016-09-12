@@ -17,7 +17,7 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 _none_
 
 #### missing Shopify email properties
-These properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
+The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
 * `order.id`
 * `order.order_name`
 * `order.total_tax`
