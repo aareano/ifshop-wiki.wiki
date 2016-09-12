@@ -6,11 +6,11 @@ customer_group (CustomerGroup) is the same as customer_saved_search (CustomerSav
 
 ***
 
-* [customer_group.name](https://github.com/aareano/ifshop-wiki/customer_group#customer_groupname)
-* [customer_group.query](https://github.com/aareano/ifshop-wiki/customer_group#customer_groupquery)
-* [customer_group.customers](https://github.com/aareano/ifshop-wiki/customer_group#customer_groupcustomers)
-* [customer_group.customers_count](https://github.com/aareano/ifshop-wiki/customer_group#customer_groupcustomers_count)
-* [customer_group.all_customers_tags](https://github.com/aareano/ifshop-wiki/customer_group#customer_groupall_customers_tags)
+* [customer_group.name](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupname)
+* [customer_group.query](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupquery)
+* [customer_group.customers](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupcustomers)
+* [customer_group.customers_count](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupcustomers_count)
+* [customer_group.all_customers_tags](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupall_customers_tags)
 
 ***
 
