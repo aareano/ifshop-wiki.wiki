@@ -1,10 +1,19 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
+#### additional properties
+* `fulfillment.fulfillment_events`
+
 #### missing properties
 _none_
 
-#### additional properties
-* `fulfillment.fulfillment_events`
+#### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#fulfillment-properties)
+The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
+* `fulfillment.service_name`
+* `fulfillment.tracking_numbers`
+* `fulfillment.tracking_urls`
+* `fulfillment.requires_shipping`
+* `fulfillment.items_to_fulfill` (deprecated)
+* `items_to_fulfill_count` (deprecated)
 
 ***
 * [fulfillment.fulfillment_events](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentfulfillment_events)
