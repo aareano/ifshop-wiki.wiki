@@ -1,7 +1,7 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/product).
 
 #### additional properties
-_none_
+* `product.shop`
 
 #### missing properties
 * `product.selected_variant`
@@ -30,6 +30,7 @@ _none_
 * [product.price_max](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_max)
 * [product.price_min](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_min)
 * [product.price_varies](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_varies)
+* [product.shop](https://github.com/aareano/ifshop-wiki/wiki/product#productshop)
 * [product.tags](https://github.com/aareano/ifshop-wiki/wiki/product#producttags)
 * [product.template_suffix](https://github.com/aareano/ifshop-wiki/wiki/product#producttemplate_suffix)
 * [product.title](https://github.com/aareano/ifshop-wiki/wiki/product#producttitle)
@@ -201,6 +202,17 @@ Returns the lowest price of the product. Use one of the money filters to return 
 #### `product.price_varies`
 
 Returns `true` if the product's variants have varying prices. Returns `false` if all of the product's variants have the same price.
+
+***
+
+#### `product.shop`
+
+Defined for the following events:
+* a product is created
+* a product is updated
+* a product is deleted
+
+Returns the shop drop.
 
 ***
 

@@ -5,6 +5,7 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * `shop.email_accent_color`
 * `shop.email_logo_url`
 * `shop.email_logo_width`
+* `shop.shop`
 
 #### missing properties
 _none_
@@ -31,6 +32,7 @@ _none_
 * [shop.permanent_domain](https://github.com/aareano/ifshop-wiki/wiki/shop#shoppermanent_domain)
 * [shop.products_count](https://github.com/aareano/ifshop-wiki/wiki/shop#shopproducts_count)
 * [shop.secure_url](https://github.com/aareano/ifshop-wiki/wiki/shop#shopsecure_url)
+* [shop.shop](https://github.com/aareano/ifshop-wiki/wiki/shop#shopshop)
 * [shop.types](https://github.com/aareano/ifshop-wiki/wiki/shop#shoptypes)
 * [shop.url](https://github.com/aareano/ifshop-wiki/wiki/shop#shopurl)
 * [shop.vendors](https://github.com/aareano/ifshop-wiki/wiki/shop#shopvendors)
@@ -141,6 +143,17 @@ Returns the .myshopify.com URL of the shop.
 #### `shop.products_count`
 
 Returns the number of products in the shop.
+
+***
+
+#### `shop.shop`
+
+Defined for the following events:
+* your shop is updated
+
+Returns the shop drop.
+
+This property may seem a bit redundant, but it allows for consistent access to the global shop liquid variables. With this here, you can _always_ access those variables via `shop.property_name_here`, like `shop.email_logo_url`.
 
 ***
 

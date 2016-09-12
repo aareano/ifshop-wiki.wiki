@@ -1,4 +1,4 @@
-The email action is available for all events.
+The email action is available for all events except 'a refund is created'. Refund support is coming soon.
 
 Emails have 6 text fields:
 * From
@@ -133,230 +133,197 @@ _Warning: There is extremely limited availability of data for events that have t
 #### a cart is created
 
 * [cart](https://github.com/aareano/ifshop-wiki/wiki/cart)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a cart is updated
 
 * [cart](https://github.com/aareano/ifshop-wiki/wiki/cart)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a checkout is created
 
 * [checkout](https://github.com/aareano/ifshop-wiki/wiki/checkout)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a checkout is deleted
 
 * [checkout](https://github.com/aareano/ifshop-wiki/wiki/checkout)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a checkout is updated
 
 * [checkout](https://github.com/aareano/ifshop-wiki/wiki/checkout)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a collection is created
 
 * [collection](https://github.com/aareano/ifshop-wiki/wiki/collection)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
-#### a product is added or removed from a collection
+#### a collection's product list changes
 
 * [collection](https://github.com/aareano/ifshop-wiki/wiki/collection)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a collection is deleted
 
 * [collection](https://github.com/aareano/ifshop-wiki/wiki/collection)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer group is created
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer group is updated
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer group is deleted
 
 * [customer_group](https://github.com/aareano/ifshop-wiki/wiki/customer_group)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer is created
 
 * [customer](https://github.com/aareano/ifshop-wiki/wiki/customer)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer is deleted
 
 * [customer](https://github.com/aareano/ifshop-wiki/wiki/customer)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer is disabled
 
 * [customer](https://github.com/aareano/ifshop-wiki/wiki/customer)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer is enabled
 
 * [customer](https://github.com/aareano/ifshop-wiki/wiki/customer)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a customer is updated
 
 * [customer](https://github.com/aareano/ifshop-wiki/wiki/customer)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a fulfillment event is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a fulfillment event is deleted
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a fulfillment is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a fulfillment is updated
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is deleted
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is updated
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is paid
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is cancelled
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is fulfilled
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order is partially fulfilled
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### an order transaction is created
 
 * [order](https://github.com/aareano/ifshop-wiki/wiki/order)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a product is created
 
 * [product](https://github.com/aareano/ifshop-wiki/wiki/product)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a product is updated
 
 * [product](https://github.com/aareano/ifshop-wiki/wiki/product)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a product is deleted
 
 * [product](https://github.com/aareano/ifshop-wiki/wiki/product)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a refund is created
 
 * [refund](https://github.com/aareano/ifshop-wiki/wiki/refund)
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 ***
 
 #### a shop is updated
 
-* [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 * [shop](https://github.com/aareano/ifshop-wiki/wiki/shop)
 
 `shop` is listed twice intentionally. The second listing allows global `shop` variables to still be accessed via {{ shop.email_logo_url }}. This is purely to allow for consistency. If you so desired, you _could_ also access these global variables {{ email_logo_url }} for this event alone.

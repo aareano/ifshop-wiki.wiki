@@ -11,6 +11,7 @@ customer_group (CustomerGroup) is the same as customer_saved_search (CustomerSav
 * [customer_group.customers](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupcustomers)
 * [customer_group.customers_count](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupcustomers_count)
 * [customer_group.all_customers_tags](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupall_customers_tags)
+* [customer_group.shop](https://github.com/aareano/ifshop-wiki/wiki/customer_group#customer_groupshop)
 
 ***
 
@@ -65,3 +66,14 @@ _Output_
 ```
 first_tag, second_tag
 ```
+
+***
+
+#### `customer_group.shop`
+
+Defined for the following events:
+* a customer group is created
+* a customer group is updated
+* a customer group is deleted
+
+Returns the shop drop.

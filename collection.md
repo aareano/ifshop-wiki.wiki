@@ -1,9 +1,9 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/collection).
 
-#### missing properties
-_none_
-
 #### additional properties
+* `collection.shop`
+
+#### missing properties
 _none_
 
 ***
@@ -24,6 +24,7 @@ _none_
 * [collection.products](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionproducts)
 * [collection.products_count](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionproducts_count)
 * [collection.published_at](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionpublished_at)
+* [collection.shop](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectionshop)
 * [collection.tags](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectiontags)
 * [collection.template_suffix](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectiontemplate_suffix)
 * [collection.title](https://github.com/aareano/ifshop-wiki/wiki/custom_collection/#collectiontitle)
@@ -228,6 +229,17 @@ _Output_
 Returns the date and time when the collection was published. You can set this information on the collection's page in your Shopify admin by the Set publish date calendar icon.
 
 You can use a date filter to format the date.
+
+***
+
+#### `collection.shop`
+
+Defined for the following events:
+* a collection is created
+* a collection's product list changes
+* a collection is deleted
+
+Returns the shop drop.
 
 ***
 

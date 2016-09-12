@@ -4,13 +4,14 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * `checkout.attributes`
 
 #### additional properties
-_none_
+* `checkout.shop`
 
 ***
 
 * [cart.item_count](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartitem_count)
 * [cart.items](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartitems)
 * [cart.note](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartnote)
+* [cart.shop](https://github.com/aareano/ifshop-wiki/wiki/cart/#cartshop)
 * [cart.total_price](https://github.com/aareano/ifshop-wiki/wiki/cart/#carttotal_price)
 * [cart.total_weight](https://github.com/aareano/ifshop-wiki/wiki/cart/#carttotal_weight)
 
@@ -51,6 +52,16 @@ _Output_
 ```
 Hope you like the gift, Kylea!
 ```
+
+***
+
+#### `cart.shop`
+
+Defined for the following events:
+* a cart is created
+* a cart is updated
+
+Returns the shop drop.
 
 ***
 

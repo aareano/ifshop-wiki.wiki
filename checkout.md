@@ -1,11 +1,12 @@
 This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart)
 
-#### missing properties
-* `checkout.attributes`
-
 #### additional properties
 * `checkout.customer`
+* `checkout.shop`
 * `checkout.transaction`
+
+#### missing properties
+* `checkout.attributes`
 
 ***
 
@@ -33,6 +34,7 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * [checkout.shipping_method](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutshipping_method)
 * [checkout.shipping_methods](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutshipping_methods)
 * [checkout.shipping_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutshipping_price)
+* [checkout.shop](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutshop)
 * [checkout.subtotal_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutsubtotal_price)
 * [checkout.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_lines)
 * [checkout.tax_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_price)
@@ -237,6 +239,17 @@ Shipping methods: <br>
 #### `checkout.shipping_price`
 
 Returns the shipping price of the checkout. Use one of the money filters to return the value in a monetary format.
+
+***
+
+#### `checkout.shop`
+
+Defined for the following events:
+* a checkout is created
+* a checkout is deleted
+* a checkout is updated
+
+Returns the shop drop.
 
 ***
 
