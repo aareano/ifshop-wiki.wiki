@@ -13,30 +13,8 @@ _none_
 * `order.order_status_url`
 * `order.requires_shipping`
 * `order.shipping_method`
-
-#### `order.shop`
-
-Defined for the following events:
-* a fulfillment event is created
-* a fulfillment event is deleted
-* a fulfillment is created
-* a fulfillment is updated
-* an order is cancelled
-* an order is created
-* an order is deleted
-* an order is fulfilled
-* an order is paid
-* an order is partially fulfilled
-* an order is updated
-* an order transaction is created
-
-Returns the shop drop.
-
-**** `order.shop`
-
+* `order.shop`
 * `order.transaction`
-
-***
 
 * [order.billing_address](https://github.com/aareano/ifshop-wiki/wiki/order#orderbilling_address)
 * [order.cancel_reason](https://github.com/aareano/ifshop-wiki/wiki/order#ordercancel_reason)
@@ -69,27 +47,7 @@ Returns the shop drop.
 * [order.shipping_method](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_method)
 * [order.shipping_methods](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_methods)
 * [order.shipping_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_price)
-
-#### `order.shop`
-
-Defined for the following events:
-* a fulfillment event is creata fulfillment event is deleted
-* a fulfillment is created
-* a fulfillment is updated
-* an order is cancelled
-* an order is created
-* an order is deleted
-* an order is fulfilled
-* an order is paid
-* an order is partially fulfilled
-* an order is updated
-* an order transaction is created
-* ed
-
-Returns the shop drop.
-
-**** [order.shop](https://github.com/aareano/ifshop-wiki/wiki/order#ordershop)
-
+* [order.shop](https://github.com/aareano/ifshop-wiki/wiki/order#ordershop)
 * [order.subtotal_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordersubtotal_price)
 * [order.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/order#ordertax_lines)
 * [order.tax_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordertax_price)
