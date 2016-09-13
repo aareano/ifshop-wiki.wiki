@@ -5,6 +5,7 @@ Emails have 6 text fields:
   * This field is not editable - emails will always be sent from an ifshop address.
 * Reply To
   * This field is the 'To' address(es) that a reply email would be sent to. This should probably be your shop's customer-facing contact address or something similar.
+  * Try this: `{{ shop.email }}`
 * To
 * Cc
 * Bcc
@@ -27,9 +28,13 @@ _Roadmap: Soon the activity log will show whether a rule executed successfully o
 
 Since ifshop is not hosted by shopify itself, URLs need to be [absolute instead of relative](https://www.google.com/search?q=absolute+vs+relative+url&oq=absolute+vs+relative+url&aqs=chrome..69i57j69i59j69i60l2.300j0j1&sourceid=chrome&ie=UTF-8). For example to include a stylesheet in your email:
 * In emails sent by Shopify, you would write:
-  * \<link rel="stylesheet" type="text/css" href="/assets/notifications/styles.css">
+```html
+<link rel="stylesheet" type="text/css" href="/assets/notifications/styles.css">
+```
 * In email sent by ifshop, you need an absolute URL:
-  * \<link rel="stylesheet" type="text/css" href="https://myshop.myshopify.com/assets/notifications/styles.css">
+```html
+<link rel="stylesheet" type="text/css" href="https://myshop.myshopify.com/assets/notifications/styles.css">
+```
 
 ### Liquid
 
@@ -42,17 +47,17 @@ _Worthwhile: For examples on email templates, check out your shop's notification
 #### Global Shop Liquid Variables
 
 There are a few pieces of Shopify's email liquid templating set-up that are not accessible from Shopify's API, including the three global shop liquid variables that are available in all of Shopify's email template:
-* {{ shop.email_logo_url }}
-* {{ shop.email_logo_width }}
-* {{ shop.email_accent_color }}
+* `{{ shop.email_logo_url }}`
+* `{{ shop.email_logo_width }}`
+* `{{ shop.email_accent_color }}`
 
 Much as I would like to streamline the processes for you, I cannot. It is up to you to port these values over to ifshop. Here's how:
 
 1. Navigate to your email template settings page (Settings > Notifications)
 2. Click the "Customize" button on the top-left
-3. {{ shop.email_logo_url }} - Right click on the image of your logo (add a logo if you haven't yet) and select "Copy image address"
-4. {{ shop.email_logo_width }} - Copy the "Logo width (pixels)" value
-5. {{ shop.email_accent_color }} - Copy the "Accent color" value (including the "#" sign)
+3. `{{ shop.email_logo_url }}` - Right click on the image of your logo (add a logo if you haven't yet) and select "Copy image address"
+4. `{{ shop.email_logo_width }}` - Copy the "Logo width (pixels)" value
+5. `{{ shop.email_accent_color }}` - Copy the "Accent color" value (including the "#" sign)
 6. Go to ifshop and open the edit page of any rule with "send an email" as the action
 7. In the rule's edit page, click "EDIT SHOP LIQUID VARIABLES"
 8. Paste the value you copied into the correct text field to the right of the equal sign
