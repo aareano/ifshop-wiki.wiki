@@ -24,4 +24,4 @@ The following filters are not (yet) supported by ifshop:
 * `url_for_vendor`
 * `within`
 
-The drops that are supported will have an entry in the ifshop documentation in the "Liquid" section. If there is not a page for a particular drop it is not supported, at least for the time being.
+Drops that are supported will have an entry in the ifshop documentation in the "Liquid" section. If there is not a page for a particular drop it is not (yet) supported.
