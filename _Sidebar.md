@@ -18,7 +18,7 @@ Actions
 - [[Tagging]]
 - [[Email]]
 
-Liquid
+Liquid Drops
 ===============
 - [[address]]
 - [[billing_address]]
