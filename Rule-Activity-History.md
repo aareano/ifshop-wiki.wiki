@@ -9,3 +9,7 @@ _Tip: The text field at the bottom of each event card is the [JSON](http://www.w
 If the event includes line items, they will be displayed and linked to the product in your shop.
 
 ![Rule Activity Page](https://github.com/aareano/ifshop-wiki/raw/master/screenshots/activity.png)
+
+***
+
+_Known issue: When the history shown on this page becomes long, the ifshop starts acting sluggish. Temporary fix: manually refresh when you go to a different ifshop page._
