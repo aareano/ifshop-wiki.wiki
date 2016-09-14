@@ -1,4 +1,4 @@
-Liquid is a templating system designed and maintained by Shopify. ifshop has mirrored Shopify's use of Liquid almost exactly.
+Liquid is a templating system designed and maintained by Shopify. ifshop mirrors Shopify's use of Liquid almost exactly.
 
 **The basics of Liquid are explained by Shopify [here](https://help.shopify.com/themes/liquid/basics).** The tags, objects (referred to as "drops" in ifshop's documentation), and filters described in the docs are mirrored in ifshop with the following exceptions:
 
