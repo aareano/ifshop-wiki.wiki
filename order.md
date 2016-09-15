@@ -1,4 +1,4 @@
-This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
+This drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/address).
 
 #### additional properties
 * `order.discounts_amount`
