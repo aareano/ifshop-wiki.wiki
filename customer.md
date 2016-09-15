@@ -21,14 +21,7 @@ _none_
 * [customer.name](https://github.com/aareano/ifshop-wiki/wiki/customer/#customername)
 * [customer.orders](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders)
 * [customer.orders_count](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders_count)
-* [customer.shop]
-
-Defined for the following events:
-* a customer is created
-* a customer is deleted
-* a customer is disabled
-* a customer is enabled
-* a customer is updated(https://github.com/aareano/ifshop-wiki/wiki/customer/#customershop)
+* [customer.shop](https://github.com/aareano/ifshop-wiki/wiki/customer/#customershop)
 * [customer.tags](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertags)
 * [customer.total_spent](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertotal_spent)
 
