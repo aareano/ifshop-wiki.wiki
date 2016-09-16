@@ -89,3 +89,8 @@ The documentation for these filters is coming soon!
 * `tablerow`
 * `template`
 * `theme`
+
+#### missing tags
+* `form`
+* `layout`
+* `paginate`
