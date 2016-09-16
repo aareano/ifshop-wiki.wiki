@@ -23,5 +23,7 @@ The following filters are not (yet) supported by ifshop:
 * `url_for_type`
 * `url_for_vendor`
 * `within`
+* `money_without_trailing_zeros`
+* `money_without_currency`
 
 Drops that are supported will have an entry in the ifshop documentation in the "Liquid" section. If there is not a page for a particular drop it is not (yet) supported.
