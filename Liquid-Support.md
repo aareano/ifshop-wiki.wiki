@@ -3,9 +3,7 @@ Liquid is a templating system designed and maintained by Shopify. ifshop mirrors
 **The basics of Liquid are explained by Shopify [here](https://help.shopify.com/themes/liquid/basics).** The tags, objects (referred to as "drops" in ifshop's documentation), and filters described in Shopify's docs are mirrored in ifshop with the following exceptions:
 
 #### additional filters
-
 The documentation for these filters is coming soon!
-
 * `apply_operation`
 * `compact`
 * `currency`
@@ -55,4 +53,39 @@ The documentation for these filters is coming soon!
 * `url_param_escape`
 * `within`
 
-Drops that are supported will have an entry in the ifshop documentation in the "Liquid" section. If there is not a page for a particular drop it is not (yet) supported.
+#### additional drops
+* `billing_address`
+* `customer_group`
+* `default_address`
+* `fulfillment_event`
+* `fulfillment_line_item`
+* `payment_details`
+* `product_option`
+* `receipt`
+* `refund`
+* `refund_line_item`
+* `shipping_address`
+
+#### missing drops
+* `article`
+* `blog`
+* `comment`
+* `country_option_tags`
+* `current_page`
+* `current_tags`
+* `forloop`
+* `form`
+* `handle`
+* `link`
+* `linklist`
+* `metafield`
+* `page`
+* `page_description`
+* `page_title`
+* `paginate`
+* `part`
+* `script`
+* `search`
+* `tablerow`
+* `template`
+* `theme`
