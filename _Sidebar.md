@@ -17,6 +17,7 @@ Actions
 ===============
 - [[Tagging]]
 - [[Email]]
+- [[Filter]]
 
 Liquid Drops
 ===============
