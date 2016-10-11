@@ -6,6 +6,7 @@ This drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/obje
 * `order.fulfillment`
 * `order.fulfillment_event`
 * `order.fulfillments`
+* `order.id`
 * `order.item_count`
 * `order.order_status_url`
 * `order.requires_shipping`
@@ -18,7 +19,6 @@ _none_
 
 #### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#order-fulfillment)
 The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
-* `order.id`
 * `order.order_name`
 * `order.total_tax`
 * `order.attributes`
@@ -49,6 +49,7 @@ The following properties are available in Shopify's email templates, but are not
 * [order.fulfillment_status](https://github.com/aareano/ifshop-wiki/wiki/order#orderfulfillment_status)
 * [order.fulfillment_status_label](https://github.com/aareano/ifshop-wiki/wiki/order#orderfulfillment_status_label)
 * [order.fulfillments](https://github.com/aareano/ifshop-wiki/wiki/order#orderfulfillments)
+* [order.id](https://github.com/aareano/ifshop-wiki/wiki/order#orderid)
 * [order.item_count](https://github.com/aareano/ifshop-wiki/wiki/order#orderitem_count)
 * [order.line_items](https://github.com/aareano/ifshop-wiki/wiki/order#orderline_items)
 * [order.location](https://github.com/aareano/ifshop-wiki/wiki/order#orderlocation)
@@ -291,6 +292,12 @@ _Output_
 English: Unfulfilled
 French: Non confirmée
 ```
+
+***
+
+#### `order.id`
+
+Returns the id of the order. This is used for Shopify's API purposes.
 
 ***
 
