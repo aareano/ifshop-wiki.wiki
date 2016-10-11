@@ -1,10 +1,6 @@
-Here's an example of the liquid tree available to you for these events:
-* a customer is created
-* a customer is disabled
-* a customer is enabled
-* a customer is updated
+Here's an example of the liquid tree available to you for the customer events (see below).
 
-_Note_: The tree is not exhautive (in theory, it goes on forever) but illustrative of the amount and structure of the data available to you.
+_Note_: This tree is an illustrative, but not exhaustive - in theory, it goes on forever! - demonstration of the amount and structure of the data available to you.
 
 ```
 customer
@@ -56,5 +52,11 @@ customer
     └── customCollection
 ```
 
-The following event has limited data availability because Shopify deletes the data immediately, before ifshop has access to it:
+The tree is representative of what you can expect for the following events:
+* a customer is created
+* a customer is disabled
+* a customer is enabled
+* a customer is updated
+
+The remaining customer event has limited data availability because Shopify deletes the data immediately, before ifshop has access to it:
 * a customer is deleted
