@@ -49,7 +49,7 @@ order
 │   │   ├── productOption
 │   │   └── productOption
 │   └── variant
-│       ├── image
+│       └── image
 ├── taxLine
 ├── transaction
 │   ├── paymentDetails
