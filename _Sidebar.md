@@ -15,18 +15,18 @@ ifshop
 
 Events
 ===============
-- [[Carts]]
-- [[Checkouts]]
-- [[Collections]]
-- [[CustomerGroups]]
-- [[Customers]]
-- [[FulfillmentEvents]]
-- [[Fulfillments]]
-- [[Orders]]
-- [[OrderTransactions]]
-- [[Products]]
-- [[Refunds]]
-- [[Shop]]
+- [[Carts Events]]
+- [[Checkouts Events]]
+- [[Collections Events]]
+- [[CustomerGroups Events]]
+- [[Customers Events]]
+- [[FulfillmentEvents Events]]
+- [[Fulfillments Events]]
+- [[Orders Events]]
+- [[OrderTransactions Events]]
+- [[Products Events]]
+- [[Refunds Events]]
+- [[Shop Events]]
 
 Actions
 ===============
