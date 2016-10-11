@@ -77,7 +77,6 @@ order
 ├── shippingMethod
 └── shop
     └── customCollection
-
 ```
 
 The tree is representative of what you can expect for the following events:
