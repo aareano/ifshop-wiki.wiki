@@ -6,61 +6,61 @@ _Warning_: The tree of liquid drops you encounter in practice will almost certai
 
 ```
 order
-├── billingAddress
+├── billing_address
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   └── customer_default_address
 ├── discount
 ├── fulfillment
-│   ├── fulfillmentEvent
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
-│   │   │   ├── product
-│   │   │   │   ├── customCollection
-│   │   │   │   ├── image
-│   │   │   │   ├── image
-│   │   │   │   └── productOption
-│   │   │   └── variant
-│   │   │       └── image
+│   ├── fulfillment_event
+│   └── fulfillment_line_item
+│       └── line_item
+│           ├── product
+│           │   ├── custom_collection
+│           │   ├── image
+│           │   ├── image
+│           │   └── product_option
+│           └── variant
+│               └── image
 ├── fulfillment
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
-│   │   │   ├── product
-│   │   │   │   ├── customCollection
-│   │   │   │   ├── image
-│   │   │   │   ├── image
-│   │   │   │   └── productOption
-│   │   │   └── variant
-│   │   │       └── image
+│   └── fulfillment_line_item
+│       └── line_item
+│           ├── product
+│           │   ├── custom_collection
+│           │   ├── image
+│           │   ├── image
+│           │   └── product_option
+│           └── variant
+│               └── image
 ├── fulfillment
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
-│   │   │   ├── product
-│   │   │   │   ├── customCollection
-│   │   │   │   ├── image
-│   │   │   │   ├── productOption
-│   │   │   │   └── productOption
-│   │   │   └── variant
-│   │   │       └── image
-├── fulfillmentEvent
-├── lineItem
+│   └── fulfillment_line_item
+│       └── line_item
+│           ├── product
+│           │   ├── custom_collection
+│           │   ├── image
+│           │   ├── product_option
+│           │   └── product_option
+│           └── variant
+│               └── image
+├── fulfillment_event
+├── line_item
 │   ├── product
-│   │   ├── customCollection
+│   │   ├── custom_collection
 │   │   ├── image
-│   │   ├── productOption
-│   │   └── productOption
+│   │   ├── product_option
+│   │   └── product_option
 │   └── variant
 │       ├── image
 ├── taxLine
 ├── transaction
-│   ├── paymentDetails
+│   ├── payment_details
 │   └── receipt
 ├── transaction
 │   └── receipt
-├── shippingAddress
-├── shippingMethod
+├── shipping_address
+├── shipping_method
 └── shop
-    └── customCollection
+    └── custom_collection
 ```
 
 The tree is representative of what you can expect for the following events:

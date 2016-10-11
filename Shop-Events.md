@@ -6,9 +6,9 @@ _Warning_: The tree of liquid drops you encounter in practice will almost certai
 
 ```
 shop
-├── customCollection
-├── customCollection
-├── customCollection
+├── custom_collection
+├── custom_collection
+├── custom_collection
 └── shop
 ```
 

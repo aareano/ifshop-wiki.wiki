@@ -7,20 +7,20 @@ _Warning_: The tree of liquid drops you encounter in practice will almost certai
 ```
 checkout
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
-├── lineItem
+│   ├── customer_address
+│   └── customer_default_address
+├── line_item
 │   ├── product
-│   │   ├── customCollection
+│   │   ├── custom_collection
 │   │   ├── image
 │   │   ├── image
-│   │   └── productOption
+│   │   └── product_option
 │   └── variant
 │       └── image
-├── shippingAddress
+├── shipping_address
 ├── shop
-│   └── customCollection
-└── shippingMethod
+│   └── custom_collection
+└── shipping_method
 ```
 
 The tree is representative of what you can expect for the following events:

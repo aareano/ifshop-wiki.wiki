@@ -5,22 +5,22 @@ _Note_: This tree is an illustrative, but not exhaustive - in theory, it goes on
 _Warning_: The tree of liquid drops you encounter in practice will almost certainly be different than this. This is merely an example.
 
 ```
-customerGroup
+customer_group
 ├── customer
-│   ├── customerAddress
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   ├── customer_address
+│   └── customer_default_address
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   └── customer_default_address
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   └── customer_default_address
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   └── customer_default_address
 └── shop
-    └── customCollection
+    └── custom_collection
 
 ```
 

@@ -6,77 +6,77 @@ _Warning_: The tree of liquid drops you encounter in practice will almost certai
 
 ```
 order
-├── billingAddress
+├── billing_address
 ├── customer
-│   ├── customerAddress
-│   └── customerDefaultAddress
+│   ├── customer_address
+│   └── customer_default_address
 ├── discount
 ├── fulfillment
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
+│   ├── fulfillment_line_item
+│   │   ├── line_item
 │   │   │   ├── product
-│   │   │   │   ├── customCollection
+│   │   │   │   ├── custom_collection
 │   │   │   │   ├── image
 │   │   │   │   ├── image
 │   │   │   │   ├── image
-│   │   │   │   └── productOption
+│   │   │   │   └── product_option
 │   │   │   └── variant
 │   │   │       └── image
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
-│   │   │   ├── product
-│   │   │   │   ├── customCollection
-│   │   │   │   ├── image
-│   │   │   │   ├── image
-│   │   │   │   ├── image
-│   │   │   │   ├── productOption
-│   │   │   │   └── productOption
-│   │   │   └── variant
-│   │   │       └── image
-├── lineItem
+│   ├── fulfillment_line_item
+│   │   └── line_item
+│   │       ├── product
+│   │       │   ├── custom_collection
+│   │       │   ├── image
+│   │       │   ├── image
+│   │       │   ├── image
+│   │       │   ├── product_option
+│   │       │   └── product_option
+│   │       └── variant
+│   │           └── image
+├── line_item
 │   ├── product
-│   │   ├── customCollection
+│   │   ├── custom_collection
 │   │   ├── image
 │   │   ├── image
 │   │   ├── image
-│   │   └── productOption
+│   │   └── product_option
 │   └── variant
 │       └── image
-├── lineItem
+├── line_item
 │   ├── product
-│   │   ├── customCollection
+│   │   ├── custom_collection
 │   │   ├── image
 │   │   ├── image
 │   │   ├── image
-│   │   ├── productOption
-│   │   └── productOption
+│   │   ├── product_option
+│   │   └── product_option
 │   └── variant
 │       └── image
 ├── refund
 │   ├── transaction
 │   │   └── receipt
-│   └── refundLineItem
-│   │   └── lineItem
-│   └── refundLineItem
-│       └── lineItem
+│   ├── refund_line_item
+│   │   └── line_item
+│   └── refund_line_item
+│       └── line_item
 ├── refund
 │   ├── transaction
 │   │   └── receipt
-│   ├── refundLineItem
-│   │   └── lineItem
-│   └── refundLineItem
-│       └── lineItem
+│   ├── refund_line_item
+│   │   └── line_item
+│   └── refund_line_item
+│       └── line_item
 ├── transaction
-│   ├── paymentDetails
+│   ├── payment_details
 │   └── receipt
 ├── transaction
 │   └── receipt
 ├── transaction
 │   └── receipt
-├── shippingAddress
-├── shippingMethod
+├── shipping_address
+├── shipping_method
 └── shop
-    └── customCollection
+    └── custom_collection
 ```
 
 The tree is representative of what you can expect for the following events:

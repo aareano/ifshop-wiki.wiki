@@ -12,8 +12,8 @@ product
 ├── image
 ├── image
 ├── image
-├── productOption
-├── productOption
+├── product_option
+├── product_option
 ├── variant
 │   └── image
 ├── variant
