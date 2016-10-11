@@ -21,7 +21,7 @@ order
 │   │   │   │   ├── image
 │   │   │   │   └── productOption
 │   │   │   └── variant
-│   │   │   │   └── image
+│   │   │       └── image
 │   ├── fulfillmentLineItem
 │   │   ├── lineItem
 │   │   │   ├── product
@@ -32,7 +32,7 @@ order
 │   │   │   │   ├── productOption
 │   │   │   │   └── productOption
 │   │   │   └── variant
-│   │   │   │   └── image
+│   │   │       └── image
 ├── lineItem
 │   ├── product
 │   │   ├── customCollection
@@ -41,7 +41,7 @@ order
 │   │   ├── image
 │   │   └── productOption
 │   └── variant
-│   │   └── image
+│       └── image
 ├── lineItem
 │   ├── product
 │   │   ├── customCollection
@@ -57,14 +57,14 @@ order
 │   │   └── receipt
 │   └── refundLineItem
 │   │   └── lineItem
-│   ├── refundLineItem
+│   └── refundLineItem
 │       └── lineItem
 ├── refund
 │   ├── transaction
 │   │   └── receipt
 │   ├── refundLineItem
 │   │   └── lineItem
-│   ├── refundLineItem
+│   └── refundLineItem
 │       └── lineItem
 ├── transaction
 │   ├── paymentDetails
