@@ -51,7 +51,7 @@ order
 │   │   └── product_option
 │   └── variant
 │       ├── image
-├── taxLine
+├── tax_line
 ├── transaction
 │   ├── payment_details
 │   └── receipt
