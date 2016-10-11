@@ -33,16 +33,15 @@ order
 │   │   │   └── variant
 │   │   │       └── image
 ├── fulfillment
-│   ├── fulfillmentLineItem
-│   │   ├── lineItem
-│   │   │   ├── product
-│   │   │   │   ├── customCollection
-│   │   │   │   ├── image
-│   │   │   │   ├── productOption
-│   │   │   │   └── productOption
-│   │   │   └── variant
-│   │   │       └── image
-├── fulfillmentEvent
+│   └── fulfillmentLineItem
+│       └── lineItem
+│           ├── product
+│           │   ├── customCollection
+│           │   ├── image
+│           │   ├── productOption
+│           │   └── productOption
+│           └── variant
+│               └── image
 ├── lineItem
 │   ├── product
 │   │   ├── customCollection
