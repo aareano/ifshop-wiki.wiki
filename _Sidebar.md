@@ -13,6 +13,21 @@ ifshop
 - [[Subscription]]
 - [[Roadmap]]
 
+Events
+===============
+- [[Carts]]
+- [[Checkouts]]
+- [[Collections]]
+- [[CustomerGroups]]
+- [[Customers]]
+- [[FulfillmentEvents]]
+- [[Fulfillments]]
+- [[Orders]]
+- [[OrderTransactions]]
+- [[Products]]
+- [[Refunds]]
+- [[Shop]]
+
 Actions
 ===============
 - [[Tagging]]
