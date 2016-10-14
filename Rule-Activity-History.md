@@ -1,3 +1,5 @@
+**This content is out of date**
+
 The Rule Activity page is the place to view all of your rules' occurrences. Rules are paired with a snapshot of the event that triggered them so that you can see exactly what the details of the event were when it triggered the rule.
 
 _Important: The event snapshot that you see was taken before the rule was executed, so any changes that the rule made will not appear there._
