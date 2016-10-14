@@ -197,8 +197,9 @@ _Input_
 _Output_
 ```html
 Balloon Shirt - Medium
-To output just the product title or variant title, you can access the title of the respective variables.
 ```
+
+To output just the product title or variant title, you can access the title of the respective variables.
 
 _Input_
 ```html
