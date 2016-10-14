@@ -16,11 +16,11 @@ The following properties are available in Shopify's email templates, but are not
 * `items_to_fulfill_count` (deprecated)
 
 ***
-* [fulfillment.fulfillment_events](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentfulfillment_events)
-* [fulfillment.fulfillment_line_items](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentfulfillment_line_items)
+* [fulfillment.fulfillment_events](https://github.com/aareano/ifshop-wiki/wiki/fulfillment#fulfillmentfulfillment_events)
+* [fulfillment.fulfillment_line_items](https://github.com/aareano/ifshop-wiki/wiki/fulfillment#fulfillmentfulfillment_line_items)
 * [fulfillment.item_count](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmentitem_count)
-* [fulfillment.tracking_company](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_company)
-* [fulfillment.tracking_number](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_number)
+* [fulfillment.tracking_company](https://github.com/aareano/ifshop-wiki/wiki/fulfillment#fulfillmenttracking_company)
+* [fulfillment.tracking_number](https://github.com/aareano/ifshop-wiki/wiki/fulfillment#fulfillmenttracking_number)
 * [fulfillment.tracking_url](https://github.com/aareano/ifshop-wiki/wiki/discount#fulfillmenttracking_url)
 
 ***
