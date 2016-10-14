@@ -1,3 +1,5 @@
+**This page needs to be updated - the concepts are accurate, but the details are out of date**
+
 We named ifshop because it gets at the heart of what the tool does: if-this-then-that automation.
 
 This automation is encapsulated in a _rule_. A rule comprises an event and an action. The event triggers the rule, which then executes the action.
