@@ -115,7 +115,7 @@ _Output_
 
 #### `line_item.line_price`
 
-Returns the combined price of all the items in the line_item. This is equal to line_item.price times line_item.quantity.
+Returns the combined price of all the items in the line_item. This is equal to `line_item.price` times `line_item.quantity`.
 
 ***
 
