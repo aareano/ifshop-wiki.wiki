@@ -8,20 +8,20 @@ _none_
 
 ***
 
-* [shipping_address.address1](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressaddress1)
-* [shipping_address.address2](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressaddress2)
-* [shipping_address.city](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresscity)
-* [shipping_address.company](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresscompany)
-* [shipping_address.country](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresscountry)
-* [shipping_address.country_code](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresscountry_code)
-* [shipping_address.first_name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressfirst_name)
-* [shipping_address.last_name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresslast_name)
-* [shipping_address.name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressname)
-* [shipping_address.phone](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressphone)
-* [shipping_address.province](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressprovince)
-* [shipping_address.province_code](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressprovince_code)
-* [shipping_address.street](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addressstreet)
-* [shipping_address.zip](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#addresszip)
+* [shipping_address.address1](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressaddress1)
+* [shipping_address.address2](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressaddress2)
+* [shipping_address.city](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresscity)
+* [shipping_address.company](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresscompany)
+* [shipping_address.country](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresscountry)
+* [shipping_address.country_code](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresscountry_code)
+* [shipping_address.first_name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressfirst_name)
+* [shipping_address.last_name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresslast_name)
+* [shipping_address.name](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressname)
+* [shipping_address.phone](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressphone)
+* [shipping_address.province](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressprovince)
+* [shipping_address.province_code](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressprovince_code)
+* [shipping_address.street](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addressstreet)
+* [shipping_address.zip](https://github.com/aareano/ifshop-wiki/wiki/shipping_address/#shipping_addresszip)
 
 ***
 
