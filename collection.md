@@ -9,6 +9,7 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * `collection.current_vendor`
 * `collection.next_product`
 * `collection.previous_product`
+* `collection.tags`
 
 ***
 
@@ -24,7 +25,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * [collection.products_count](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionproducts_count)
 * [collection.published_at](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionpublished_at)
 * [collection.shop](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionshop)
-* [collection.tags](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectiontags)
 * [collection.template_suffix](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectiontemplate_suffix)
 * [collection.title](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectiontitle)
 * [collection.url](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionurl)
@@ -199,12 +199,6 @@ _Output_
 ```html
 <h1>Frontpage</h1>
 ```
-
-***
-
-#### `collection.tags`
-
-Returns the tags of products in a collection that match the current view. For example, if you are viewing a collection filtered by tag, collection.tags will return the tags for the products that match the current filter.
 
 ***
 
