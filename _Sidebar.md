@@ -40,7 +40,7 @@ Liquid Drops
 - [[billing_address]]
 - [[cart]]
 - [[checkout]]
-- [[custom_collection]]
+- [[collection]]
 - [[customer]]
 - [[customer_address]]
 - [[customer_group]]
