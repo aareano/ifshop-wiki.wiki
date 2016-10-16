@@ -5,14 +5,14 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 
 #### missing properties
 * `collection.all_types`
+* `collection.current_type`
+* `collection.current_vendor`
 
 ***
 
 * [collection.all_products_count](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionall_products_count)
 * [collection.all_tags](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionall_tags)
 * [collection.all_vendors](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionall_vendors)
-* [collection.current_type](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectioncurrent_type)
-* [collection.current_vendor](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectioncurrent_vendor)
 * [collection.default_sort_by](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectiondefault_sort_by)
 * [collection.description](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectiondescription)
 * [collection.handle](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionhandle)
