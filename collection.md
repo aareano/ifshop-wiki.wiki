@@ -37,26 +37,6 @@ Returns an array of all product tags in the collection.
 
 ***
 
-#### `collection.all_types`
-
-Returns a list of all product types in a collection.
-
-_Input_
-```html
-{% for product_type in collection.all_types %}
-  {{ product_type | link_to_type }}
-{% endfor %}
-```
-
-_Output_
-```html
-<a href="/collections/types?q=Accessories" title="Accessories">Accessories</a>
-<a href="/collections/types?q=Chairs" title="Chairs">Chairs</a>
-<a href="/collections/types?q=Shoes" title="Shoes">Shoes</a>
-```
-
-***
-
 #### `collection.all_products_count`
 
 Returns the number of products in a collection. collection.all_products_count will return the total number of products even when the collection view is filtered.
