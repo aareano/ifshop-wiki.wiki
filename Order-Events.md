@@ -16,7 +16,7 @@ order
 │   └── fulfillment_line_item
 │       └── line_item
 │           ├── product
-│           │   ├── custom_collection
+│           │   ├── collection
 │           │   ├── image
 │           │   ├── image
 │           │   └── product_option
@@ -26,7 +26,7 @@ order
 │   └── fulfillment_line_item
 │       └── line_item
 │           ├── product
-│           │   ├── custom_collection
+│           │   ├── collection
 │           │   ├── image
 │           │   ├── image
 │           │   └── product_option
@@ -36,7 +36,7 @@ order
 │   └── fulfillment_line_item
 │       └── line_item
 │           ├── product
-│           │   ├── custom_collection
+│           │   ├── collection
 │           │   ├── image
 │           │   ├── image
 │           │   ├── product_option
@@ -46,7 +46,7 @@ order
 ├── fulfillment_event
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── product_option
 │   │   └── product_option
@@ -61,7 +61,7 @@ order
 ├── shipping_address
 ├── shipping_method
 └── shop
-    └── custom_collection
+    └── collection
 ```
 
 The tree is representative of what you can expect for the following events:

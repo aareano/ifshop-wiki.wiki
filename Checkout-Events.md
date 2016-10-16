@@ -11,7 +11,7 @@ checkout
 │   └── customer_default_address
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── image
 │   │   └── product_option
@@ -19,7 +19,7 @@ checkout
 │       └── image
 ├── shipping_address
 ├── shop
-│   └── custom_collection
+│   └── collection
 └── shipping_method
 ```
 

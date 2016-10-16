@@ -20,7 +20,7 @@ customer_group
 │   ├── customer_address
 │   └── customer_default_address
 └── shop
-    └── custom_collection
+    └── collection
 
 ```
 

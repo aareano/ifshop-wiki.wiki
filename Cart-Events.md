@@ -8,7 +8,7 @@ _Warning_: The tree of liquid drops you encounter in practice will almost certai
 cart
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── image
 │   │   ├── image
@@ -18,7 +18,7 @@ cart
 │       └── image
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── image
 │   │   ├── product_option
@@ -27,7 +27,7 @@ cart
 │       └── image
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── image
 │   │   └── product_option
@@ -35,14 +35,14 @@ cart
 │       └── image
 ├── line_item
 │   ├── product
-│   │   ├── custom_collection
+│   │   ├── collection
 │   │   ├── image
 │   │   ├── image
 │   │   └── product_option
 │   └── variant
 │   │   └── image
 └── shop
-    └── custom_collection
+    └── collection
 ```
 
 The tree is representative of what you can expect for the following events:
