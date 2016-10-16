@@ -5,7 +5,7 @@ _Note_: This tree is an illustrative, but not exhaustive - in theory, it goes on
 _Warning_: The tree of liquid drops you encounter in practice will almost certainly be different than this. This is merely an example.
 
 ```
-custom_collection
+collection
 ├── product
 │   ├── image
 │   ├── image
