@@ -7,6 +7,8 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * `collection.all_types`
 * `collection.current_type`
 * `collection.current_vendor`
+* `collection.next_product`
+* `collection.previous_product`
 
 ***
 
@@ -18,8 +20,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * [collection.handle](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionhandle)
 * [collection.id](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionid)
 * [collection.image](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionimage)
-* [collection.next_product](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionnext_product)
-* [collection.previous_product](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionprevious_product)
 * [collection.products](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionproducts)
 * [collection.products_count](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionproducts_count)
 * [collection.published_at](https://github.com/aareano/ifshop-wiki/wiki/collection/#collectionpublished_at)
@@ -124,22 +124,6 @@ _Output_
 ```html
 //cdn.shopify.com/s/files/1/0087/0462/collections/collection-image_medium.png?v=1337103726
 ```
-
-***
-
-#### `collection.next_product`
-
-Returns the URL of the next product in the collection. Returns nil if there is no next product.
-
-You can use collection.next_product and collection_previous product with the within filter to create "next" and "previous" links in the product.liquid template.
-
-***
-
-#### `collection.previous_product`
-
-Returns the URL of the previous product in the collection. Returns nil if there is no previous product.
-
-You can use collection.next_product and collection_previous product with the within filter to create "next" and "previous" links in the product.liquid template.
 
 ***
 
