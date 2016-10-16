@@ -75,42 +75,6 @@ _Output_
 
 ***
 
-#### `collection.current_type`
-
-Returns the product type on a /collections/types?q=TYPE collection page. For example, an automatic "Shirts" collection lists all products of type "Shirts" in the store: yourstore.myshopify.com/collections/types?q=Shirts.
-
-_Input_
-```html
-{% if collection.current_type %}
-Browse all our {{ collection.current_type | downcase }}.
-{% endif %}
-```
-
-_Output_
-```html
-Browse all our shirts.
-```
-
-***
-
-#### `collection.current_vendor`
-
-Returns the product vendor on a /collections/vendores?q=VENDOR collection page. For example, an automatic "ApparelCo" collection lists all products with the vendor "ApparelCo" in the store: yourstore.myshopify.com/collections/vendors?q=ApparelCo.
-
-_Input_
-```html
-{% if collection.current_vendor %}
-All products by {{ collection.current_vendor }}.
-{% endif %}
-```
-
-_Output_
-```html
-All products by ApparelCo.
-```
-
-***
-
 #### `collection.default_sort_by`
 
 Returns the sort order of the collection, which is set on the collection's page in your Shopify admin.
