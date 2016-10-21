@@ -183,7 +183,7 @@ _Output_
 
 #### `product.price`
 
-Returns the price of the product. Use one of the money filters to return the value in a monetary format.
+Returns the price of the product, or the price of the first variant. Use one of the money filters to return the value in a monetary format.
 
 ***
 
