@@ -11,7 +11,7 @@ ifshop
 - [[ifshop Rule Tags]]
 - [[Liquid Support]]
 - [[Subscription]]
-- [[Roadmap]]
+- [[Changelog]]
 
 Events
 ===============
