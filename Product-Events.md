@@ -36,5 +36,5 @@ The tree is representative of what you can expect for the following events:
 * a product is created
 * a product is updated
 
-The remaining product event has limited data availability because Shopify deletes the data immediately, before ifshop has access to it:
+The remaining product event has limited data availability (only the API product ID is available) because Shopify deletes the data immediately, before ifshop has access to it:
 * a product is deleted
