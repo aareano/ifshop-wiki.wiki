@@ -3,6 +3,9 @@
 * On-off toggle for specific actions in addtion to the rule on-off toggle for finer grained control
 * Conditions applied to specific actions instead of the rule as a whole
 * New action "Continue" to act as a filter for an action sequence
+* Customizable action description
+* Success indicator for activity log
+* Liquid support for action condition and action descrition fields
 * Cleaner UI
 * More robust server logic
 
