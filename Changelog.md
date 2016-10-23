@@ -7,6 +7,7 @@
 * Success indicator for activity log
 * Liquid support for action condition and action descrition fields
 * Cleaner UI
+* Faster UI
 * More robust server logic
 
 ### v1, published 09/01/2016
