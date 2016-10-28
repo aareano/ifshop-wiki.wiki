@@ -28,16 +28,20 @@ On the right, the activity log shows you a timeline of the actions that have occ
 
 ### Tags
 
-Each ifshop rule tag that you've created will appear in as a link in the navigation drawer. Click on a tag link to see all of the rules with that tag.
+Each ifshop rule tag that you've created will appear in as a link in the navigation drawer. Click on a tag link to see all of the rules with that tag. Equivalently, click on any tag that you seen on a rule to see the page for that tag.
 
 _Warning: If you create a rule from a tag page, you will not see the rule appear because the tag is not automatically applied (and so does not qualify to be shown on the tag page). Automatically tagging a rule when it is created from a tag page is a feature that's in progress._
 
 ### Subscription
 
-Rule summary pages are the places to survey groups of your ifshop rules
+When you add the app to your store, ifshop will give you a 7 day trial period during which you have access to the full feature set. When those 7 days are up, the app will become read-only. This means:
 
-The main Rules page is accessed via the **Rules** link in the navigation drawer; this page will show all of your rules that currently exist.
+* You won't be able to create new rules
+* You won't be able to edit existing rules
+* You won't be able to edit ifshop rule tags
+* You won't be able to delete activity log items
+* You will be able to view your rule activity as it existed previous to the end of your trial period.
+* You will be able to change your subscription status
+* Before or after your trial period ends, you can easily begin a subscription by heading over to the subscription page using the navigation drawer. This will ensure that your ifshop service will continue seamlessly.
 
-The other way to view a rules page is to view a rule page filtered by an ifshop tag. Click on a tag (either the grey-colored pills, or the tags listed in the navigation drawer) to be shown a listing of all of your rules that have that tag.
-
---
+Upon subscription, you will receive a bill through shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
