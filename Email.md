@@ -12,7 +12,7 @@ Emails have 6 text fields:
 * Subject
 * Body
 
-The following fields support multiple addresses:
+The following fields support multiple (comma-separated) addresses:
 * Reply To, To, Cc, Bcc
 
 Any address that is invalid will be removed from the field upon sending or preview.
@@ -20,9 +20,11 @@ Any address that is invalid will be removed from the field upon sending or previ
 The following fields must have at least one address in them for the email to be sent:
 * Reply To, To
 
-_Careful: If all the the 'To' addresses are removed, the email will not be sent, though the entry will appear in your activity log._
+_Warning: If all the the 'To' addresses are removed, the email will not be sent at all, though the entry will appear in your activity log._
 
-_Roadmap: Soon the activity log will show whether a rule executed successfully or not._
+### Test Emails
+
+You can use the "Send test email" button and popover to send yourself or someone else a test email to see what your email would like in an email client. The test email is only sent to the email address you specify in the popover - it is not sent to any of the email addresses in Reply To, To, Cc, or Bcc.
 
 ### Helpful Hints
 
