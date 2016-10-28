@@ -1,6 +1,6 @@
 Here's an example of the tree of liquid drops available to you for the fulfillment event events (see below).
 
-To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillments[0].fulfillment_line_item.line_item.product.collections[0].title`.
+To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillments[0].fulfillment_line_items[0].line_item.product.collections[0].title`.
 
 ```
 order
