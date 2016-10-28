@@ -42,10 +42,12 @@ For control over which actions are executed, you can toggle each action on or of
 
 To edit an action, click on the action's header to see it expand. Filters (described below) are at the top, and the action details are at the bottom.
 
-Action filters are part of what make ifshop really useful. Instead of executing each action in the sequence every time the rule is triggered, you can focus in on the events you really care about. An action will not execute unless all of its filters evaluate to True (if not all filters are true, ifshop will skip over that action and move on to the next one - with the exception of the "continue" action). Click the **+** button to add a filter, and adjust it to your preference:
+#### Action Filters
+
+Action filters are part of what make ifshop really useful. Instead of executing each action in the sequence every time the rule is triggered, you can focus in on the events you really care about. An action will not execute unless all of its filters evaluate to true -- if not all filters are true, ifshop will skip over that action and move on to the next one (with the exception of the "continue" action). Click the **+** button to add a filter, then adjust it to your preference:
 * To negate a filter, click the "If" or "Unless" button on the left.
 * Select the filter you'd like from the drop down menu and fill in the details to the right of the drop down.
-* If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to write your own filter using liquid (examples of custom filters).
+* If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to write your own filter using liquid (examples of custom filters are coming soon!).
 
 _Note: If you have a filter in mind that you think would be generally useful, [let me know](mailto:contact@ifshop.io?Subject=New%20Action%20Filter) and I'll add it to the drop down._
 
