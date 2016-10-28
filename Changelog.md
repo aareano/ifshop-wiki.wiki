@@ -15,4 +15,4 @@
 
 ---
 
-[Drop me a line](mailto:contact@ifshop.io) if you think of a use case that I haven't covered.
+[Drop me a line](mailto:contact@ifshop.io?Subject=Feature%20Request) if you think of a change or update you'd like to see.
