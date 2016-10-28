@@ -30,6 +30,8 @@ On the right, the activity log shows you a timeline of the actions that have occ
 
 Each ifshop rule tag that you've created will appear in as a link in the navigation drawer. Click on a tag link to see all of the rules with that tag. Equivalently, click on any tag that you seen on a rule to see the page for that tag.
 
+For details on how and why tags are used, check out the details [here](https://github.com/aareano/ifshop-wiki/wiki/Rules#tags).
+
 _Warning: If you create a rule from a tag page, you will not see the rule appear because the tag is not automatically applied (and so does not qualify to be shown on the tag page). Automatically tagging a rule when it is created from a tag page is a feature that's in progress._
 
 ### Subscription
