@@ -4,9 +4,8 @@ ifshop
 ===============
 
 - [[Home]]
-- [[Getting Around the App]]
 - [[Rules]]
-- [[Rule Summary Pages]]
+- [[Pages in the app]]
 - [[Rule Activity History]]
 - [[ifshop Rule Tags]]
 - [[Liquid Support]]
