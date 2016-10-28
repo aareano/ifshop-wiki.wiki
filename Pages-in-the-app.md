@@ -14,7 +14,7 @@ This page shows all of your rules grouped by event class. There are 12 event cla
 * Order Transactions
 * Products
 * Refunds
-* Shops
+* Shop
 
 From this page you have some options to edit rules in place, or you can click into a rule to access its [edit page](https://github.com/aareano/ifshop-wiki/wiki/Rules).
 
