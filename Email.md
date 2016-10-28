@@ -72,7 +72,7 @@ Much as I would like to streamline the processes for you, I cannot. It is up to 
 
 _Roadmap: Eventually, you'll be able to add, remove and edit entries for your shop's global liquid variables._
 
-### Liquid variables by event
+#### Liquid variables by event
 
 Depending on the event, different liquid variables are exposed for use in the email template. The most relevant drop has all of it's properties exposed directly in the template. For instance, in any customer-related event,
 all of the `customer` drop's properties are exposed directly in the template.
