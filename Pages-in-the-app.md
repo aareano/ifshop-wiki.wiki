@@ -1,4 +1,4 @@
-Each of the following pages are accessible from the navigation drawer.
+All of the following pages are accessible from the navigation drawer.
 
 ### Rules
 
