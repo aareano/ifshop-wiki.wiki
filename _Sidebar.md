@@ -6,7 +6,7 @@ ifshop
 - [[Home]]
 - [[Rules]]
 - [[Pages in the app]]
-- [[Liquid Support]]
+- [[Liquid in ifshop]]
 - [[Subscription]]
 - [[Changelog]]
 
