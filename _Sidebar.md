@@ -29,7 +29,7 @@ Actions
 ===============
 - [[Tagging]]
 - [[Email]]
-- [[Filter (a.k.a. Continue)]]
+- [[Continue (a.k.a. Filter)]]
 
 Liquid Drops
 ===============
