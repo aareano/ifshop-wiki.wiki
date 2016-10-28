@@ -12,18 +12,6 @@ ifshop
 
 Events
 ===============
-- [[Cart Events]]
-- [[Checkout Events]]
-- [[Collection Events]]
-- [[Saved Customer Search Events]]
-- [[Customer Events]]
-- [[Fulfillment Event Events]]
-- [[Fulfillment Events]]
-- [[Order Events]]
-- [[Order Transaction Events]]
-- [[Product Events]]
-- [[Refund Events]]
-- [[Shop Events]]
 
 Actions
 ===============
