@@ -42,6 +42,10 @@ For control over which actions are executed, you can toggle each action on or of
 
 To edit an action, click on the action's header to see it expand. Filters (described below) are at the top, and the action details are at the bottom.
 
+At the bottom of each action is a text field labeled "Activity log description". This is place for you to write out a description containing helpful information about the action. The description will appear in the [activity log on the dashboard page](https://github.com/aareano/ifshop-wiki/wiki/Pages-in-the-app#dashboard).
+
+_Feature: Action descriptions support liquid! For example, you could have a description like "Add 'new-product' tag to {{ product.title }}."_
+
 For details on each type of action, check out the **Actions** section on the right.
 
 #### Action Filters
@@ -50,6 +54,8 @@ Action filters are part of what make ifshop really useful. Instead of executing 
 * To negate a filter, click the "If" or "Unless" button on the left.
 * Select the filter you'd like from the drop down menu and fill in the details to the right of the drop down.
 * If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to write your own filter using liquid (examples of custom filters are coming soon!).
+
+_Feature: All action filter fields support liquid! For example, you could have a filter that said: "Unless the customer's email equals: {{ customer.email }}", which would always evaluate to false._
 
 _Note: If you have a filter in mind that you think would be generally useful, [let me know](mailto:contact@ifshop.io?Subject=New%20Action%20Filter) and I'll add it to the drop down._
 
