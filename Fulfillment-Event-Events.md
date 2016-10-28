@@ -1,8 +1,6 @@
 Here's an example of the tree of liquid drops available to you for the fulfillment event events (see below).
 
-_Note_: This tree is an illustrative, but not exhaustive - in theory, it goes on forever! - demonstration of the amount and structure of the data available to you.
-
-_Warning_: The tree of liquid drops you encounter in practice will almost certainly be different than this. This is merely an example.
+To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillments[0].fulfillment_line_item.line_item.product.collections[0].title`.
 
 ```
 order
@@ -68,3 +66,7 @@ The tree is representative of what you can expect for the following events:
 
 The remaining fulfillment event event has limited data availability because Shopify deletes the data immediately, before ifshop has access to it:
 * a fulfillment event is deleted
+
+_Note: This tree is an illustrative, but not exhaustive - in theory, it goes on forever! - demonstration of the assemblage and structure of the data available to you._
+
+_Warning: The tree of liquid drops you encounter in practice will almost certainly have different dimensions than this. This is merely an example to show structure._
