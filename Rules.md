@@ -55,7 +55,7 @@ Action filters are part of what make ifshop really useful. Instead of executing 
 * Select the filter you'd like from the drop down menu and fill in the details to the right of the drop down.
 * If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to write your own filter using liquid (examples of custom filters are coming soon!).
 
-_Feature: All action filter fields support liquid! For example, you could have a filter that said: "Unless the customer's email equals: {{ customer.email }}", which would always evaluate to false._
+_Feature: All action filter fields support liquid! For example, you could have a filter that said: "If the customer's email equals: {{ customer.email }}", which would always evaluate to true._
 
 _Note: If you have a filter in mind that you think would be generally useful, [let me know](mailto:contact@ifshop.io?Subject=New%20Action%20Filter) and I'll add it to the drop down._
 
