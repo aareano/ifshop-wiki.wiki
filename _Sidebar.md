@@ -10,8 +10,20 @@ ifshop
 - [[Subscription]]
 - [[Changelog]]
 
-Events
+Event Classes
 ===============
+- [[Carts]]
+- [[Checkouts]]
+- [[Collections]]
+- [[Saved Customer Searches]]
+- [[Customers]]
+- [[Fulfillment Events]]
+- [[Fulfillments]]
+- [[Orders]]
+- [[Order Transactions]]
+- [[Products]]
+- [[Refunds]]
+- [[Shops]]
 
 Actions
 ===============
