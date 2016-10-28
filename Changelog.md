@@ -1,5 +1,8 @@
 ### v3, not yet published
-* Update in how liquid data is accessed. Right now, if, for example, you have a rule triggered when "an order is created", you could access the order's name with just `name`. This is the way liquid drop/attribute access works in [Shopify's notification emails](https://help.shopify.com/manual/sell-online/notifications/email-variables#order-fulfillment). That was the original use of liquid in ifshop; since then, it has expanded dramatically. To increase the intuition behind variable access, **#v3** will introduce liquid drop/attribute access through the top-level drop defined for each event class. So, if the event class is "orders", you will be able to access the order name through `order.name` in addition to `name`.
+* Update in how liquid data is accessed: allow for access through the top-level drop.
+  * If the event class for a rule is "orders", you will be able to access the order's name with `order.name` in addition to `name`.
+  * If the event class for a rule is "customers", you will be able to access the customer's email with `customer.email` in addition to `email`.
+  * If the event class for a rule is "products", you will be able to access the products variants with `product.variants` in addition to `variants`, or images through `product.images` in addition to `images`.
 
 ### v2, published 10/21/2016
 * Ordered action sequences
