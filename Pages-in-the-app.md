@@ -34,7 +34,11 @@ _Warning: If you create a rule from a tag page, you will not see the rule appear
 
 ### Subscription
 
-When you add the app to your store, ifshop will give you a 7 day trial period during which you have access to the full feature set. When those 7 days are up, the app will become read-only. This means:
+When you add the app to your store, ifshop will give you a 7 day trial period during which you have access to the full feature set. Before or after your trial period ends, you can easily begin a subscription by heading over to the Subscription page using the navigation drawer. This will ensure that your ifshop service will continue seamlessly.
+
+Upon subscription, you will receive a bill through Shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
+
+If your free trial ends before you subscribe, the app will become read-only. This means:
 
 * You won't be able to create new rules
 * You won't be able to edit existing rules
@@ -42,6 +46,3 @@ When you add the app to your store, ifshop will give you a 7 day trial period du
 * You won't be able to delete activity log items
 * You will be able to view your rule activity as it existed previous to the end of your trial period.
 * You will be able to change your subscription status
-* Before or after your trial period ends, you can easily begin a subscription by heading over to the subscription page using the navigation drawer. This will ensure that your ifshop service will continue seamlessly.
-
-Upon subscription, you will receive a bill through shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
