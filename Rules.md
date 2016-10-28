@@ -36,7 +36,7 @@ A rule's event cannot be changed - if you'd like a rule with a different action,
 
 #### Actions
 
-When you create a new rule, it will initially have no actions. To create a new action, use the action selection and "Add Action" button at the bottom of the rule edit page. Add as many actions as you like. Move an action up or down in the action sequence using that action's menu items, or permanently remove an action using the "Delete Forever" item in the same menu.
+When you create a new rule, it will initially have no actions. To create a new action, use the action selection and **Add Action** button at the bottom of the rule edit page. Add as many actions as you like. Move an action up or down in the action sequence using that action's menu items, or permanently remove an action using the "Delete Forever" item in the same menu.
 
 For control over which actions are executed, you can toggle each action on or off. When you create an action, it will default to toggled off. It may be best to keep the action toggled off until you're ready for it to run; otherwise, it might happen that the rule gets executed while you're in the process of editing it!
 
