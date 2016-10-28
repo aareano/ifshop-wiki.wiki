@@ -6,8 +6,6 @@ ifshop
 - [[Home]]
 - [[Rules]]
 - [[Pages in the app]]
-- [[Rule Activity History]]
-- [[ifshop Rule Tags]]
 - [[Liquid Support]]
 - [[Subscription]]
 - [[Changelog]]
