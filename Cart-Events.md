@@ -1,4 +1,4 @@
-The **Carts** event class contains the following events:
+The **Cart** event class contains the following events:
 * a cart is created
 * a cart is updated
 
