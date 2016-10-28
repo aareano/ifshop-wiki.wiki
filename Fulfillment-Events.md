@@ -1,6 +1,10 @@
-Here's an example of the tree of liquid drops available to you for the fulfillment events (see below).
+The **Fulfillment** event class contains the following events:
+* a fulfillment is created
+* a fulfillment is updated
 
-To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillment.fulfillment_line_items[0].line_item.product.collections[0].title`.
+The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillment.fulfillment_line_items[0].line_item.product.collections[0].title`.
 
 ```
 order

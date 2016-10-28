@@ -1,6 +1,15 @@
-Here's an example of the tree of liquid drops available to you for the order events (see below).
+The **Order** event class contains the following events:
+* an order is created
+* an order is updated
+* an order is paid
+* an order is cancelled
+* an order is fulfilled
+* an order is partially_fulfilled
+* an order is deleted
 
-To access the provice (or state) of the default address of the customer to whom the order belongs, you would use `customer.default_address.provice`.
+The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the provice (or state) of the default address of the customer to whom the order belongs, you would use `customer.default_address.provice`.
 
 ```
 order

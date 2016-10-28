@@ -1,6 +1,9 @@
-Here's an example of the tree of liquid drops available to you for the order transaction events (see below).
+The **Order Transaction** event class contains the following events:
+* an order transaction is created
 
-To access the gateway of the first transaction of the order, you would use `transaction.gateway`.
+The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the gateway of the first transaction of the order, you would use `transaction.gateway`.
 
 ```
 order

@@ -1,6 +1,9 @@
-Here's an example of the tree of liquid drops available to you for the shop events (see below).
+The **Shop** event class contains the following events:
+* your shop is updated
 
-To access the source of the first image of the first product in the first collection of the shop, you would use `collections[0].products[0].images[0].src`.
+The `shop` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the source of the first image of the first product in the first collection of the shop, you would use `collections[0].products[0].images[0].src`.
 
 ```
 shop

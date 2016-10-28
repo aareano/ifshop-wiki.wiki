@@ -1,6 +1,10 @@
-Here's an example of the tree of liquid drops available to you for the customer saved search events (see below).
+The **Saved Customer Search** event class contains the following events:
+* a customer saved search is created
+* a customer saved search is updated
 
-To access the name of the last order of the first customer in the customer group, you would use `customers[0].last_order.name`.
+The `customer_group` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the name of the last order of the first customer in the customer group, you would use `customers[0].last_order.name`.
 
 ```
 customer_group

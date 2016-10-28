@@ -1,6 +1,11 @@
-Here's an example of the tree of liquid drops available to you for the collection events (see below).
+The **Collection** event class contains the following events:
+* a collection is created
+* a collection's product list changes
+* a collection is deleted
 
-To access the image of the first variant of the first product in the collection, you would use `products[0].variants[0].image`.
+The `collection` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the image of the first variant of the first product in the collection, you would use `products[0].variants[0].image`.
 
 ```
 collection

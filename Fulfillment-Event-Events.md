@@ -1,6 +1,10 @@
-Here's an example of the tree of liquid drops available to you for the fulfillment event events (see below).
+The **Fulfillment Event** event class contains the following events:
+* a fulfillment event is created
+* a fulfillment event is deleted
 
-To access the status of the fulfillment event, you would use `fulfillment_event.status`.
+The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+
+**Example Usage:** To access the status of the fulfillment event, you would use `fulfillment_event.status`.
 
 ```
 order
