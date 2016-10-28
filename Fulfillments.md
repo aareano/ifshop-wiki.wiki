@@ -1,10 +1,10 @@
-The **Fulfillment Event** event class contains the following events:
-* a fulfillment event is created
-* a fulfillment event is deleted
+The **Fulfillment** event class contains the following events:
+* a fulfillment is created
+* a fulfillment is updated
 
 The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
-**Example Usage:** To access the status of the fulfillment event, you would use `fulfillment_event.status`.
+**Example Usage:** To access the first collection title of the first line item in the first fulfillment of the order, you would use `fulfillment.fulfillment_line_items[0].line_item.product.collections[0].title`.
 
 ```
 order
@@ -44,7 +44,6 @@ order
 │           │   └── product_option
 │           └── variant
 │               └── image
-├── fulfillment_event
 ├── line_item
 │   ├── product
 │   │   ├── collection
@@ -52,7 +51,7 @@ order
 │   │   ├── product_option
 │   │   └── product_option
 │   └── variant
-│       ├── image
+│       └── image
 ├── tax_line
 ├── transaction
 │   ├── payment_details
@@ -66,10 +65,8 @@ order
 ```
 
 The tree is representative of what you can expect for the following events:
-* a fulfillment event is created
-
-The remaining fulfillment event event has limited data availability because Shopify deletes the data immediately, before ifshop has access to it:
-* a fulfillment event is deleted
+* a fulfillment is created
+* a fulfillment is updated
 
 _Note: This tree is an illustrative, but not exhaustive - in theory, it goes on forever! - demonstration of the assemblage and structure of the data available to you._
 
