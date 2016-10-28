@@ -74,7 +74,9 @@ _Roadmap: Eventually, you'll be able to add, remove and edit entries for your sh
 
 #### Liquid variables by event class
 
-Depending on the event class, different liquid drops are exposed for use in the email template. If the event class is "customers", here's an example snippet you could use.
+Depending on the event class, different liquid drops are exposed for use in the email template. To see which liquid drops are defined for which event, check out the **Event Classes** section on the right.
+
+If the event class is "customers", here's an example snippet you could use.
 
 _Input_
 ```html
@@ -97,5 +99,3 @@ _Output_
 ```
 
 _Note: the `shop` drop is available for all events via `shop.property_name_here`._
-
-To see which liquid drops are defined for which event, check out the details [here]().
