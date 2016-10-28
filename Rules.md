@@ -42,6 +42,8 @@ For control over which actions are executed, you can toggle each action on or of
 
 To edit an action, click on the action's header to see it expand. Filters (described below) are at the top, and the action details are at the bottom.
 
+For details on each type of action, check out the **Actions** section on the right.
+
 #### Action Filters
 
 Action filters are part of what make ifshop really useful. Instead of executing each action in the sequence every time the rule is triggered, you can focus in on the events you really care about. An action will not execute unless all of its filters evaluate to true -- if not all filters are true, ifshop will skip over that action and move on to the next one (with the exception of the "continue" action). Click the **+** button to add a filter, then adjust it to your preference:
