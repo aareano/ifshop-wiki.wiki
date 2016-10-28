@@ -3,12 +3,14 @@ This drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/obje
 #### additional properties
 * `order.discounts_amount`
 * `order.discounts_savings`
-* `order.fulfillment`
 * `order.fulfillment_event`
+* `order.fulfillment`
 * `order.fulfillments`
 * `order.id`
 * `order.item_count`
 * `order.order_status_url`
+* `order.refund`
+* `order.refunds`
 * `order.requires_shipping`
 * `order.shipping_method`
 * `order.shop`
@@ -57,6 +59,8 @@ The following properties are available in Shopify's email templates, but are not
 * [order.note](https://github.com/aareano/ifshop-wiki/wiki/order#ordernote)
 * [order.order_number](https://github.com/aareano/ifshop-wiki/wiki/order#orderorder_number)
 * [order.order_status_url](https://github.com/aareano/ifshop-wiki/wiki/order#orderorder_status_url)
+* [order.refund](https://github.com/aareano/ifshop-wiki/wiki/order#orderrefund)
+* [order.refunds](https://github.com/aareano/ifshop-wiki/wiki/order#orderrefunds)
 * [order.requires_shipping](https://github.com/aareano/ifshop-wiki/wiki/order#orderrequires_shipping)
 * [order.shipping_address](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_address)
 * [order.shipping_method](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_method)
@@ -355,6 +359,21 @@ Special instructions: Please deliver after 5 PM
 
 Returns the URL pointing to the [order status web page](https://help.shopify.com/manual/orders/status-tracking).
 The URL will be null unless the order was created from a checkout.
+
+***
+
+#### `order.refund`
+
+Defined for the following events:
+* a refund is created
+
+Returns a refund drop. 
+
+***
+
+#### `order.refunds`
+
+Returns the array of refund drops belonging to the order.
 
 ***
 
