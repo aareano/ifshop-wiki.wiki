@@ -35,6 +35,8 @@ Take a look at the examples below - mold them to fit your purpose, or send me a 
 
 #### an item product title equals
 
+This filter iterates through an array of `line_item`s, checking to see if any product title _is equal to_ the value of `my_title`.
+
 _prelude_
 ```
 {% assign my_title = "Sample Title" | downcase %}
@@ -68,6 +70,8 @@ results
 ```
 
 #### an item product title contains
+
+This filter iterates through an array of `line_item`s, checking to see if any product title _contains_ the value of `my_title`.
 
 _prelude_
 ```
@@ -103,6 +107,8 @@ results
 
 #### an item vendor name equals
 
+This filter iterates through an array of `line_item`s, checking to see if any product title _is equal to_ the value of `my_title`.
+
 _prelude_
 ```
 {% assign my_vendor = "Sample Vendor" | downcase %}
@@ -136,6 +142,8 @@ results
 ```
 
 #### an item vendor name contains
+
+This filter iterates through an array of `line_item`s, checking to see if any product title _contains_ the value of `my_title`.
 
 _prelude_
 ```
@@ -171,7 +179,9 @@ results
 
 #### an item price equals
 
-Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100.
+This filter iterates through an array of `line_item`s, checking to see if any variant price _is equal to_ the value of `my_price`.
+
+Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100 to get the dollar value.
 
 _prelude_
 ```
@@ -207,7 +217,9 @@ results
 
 #### an item price is greater than
 
-Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100.
+This filter iterates through an array of `line_item`s, checking to see if any variant price _is greater than_ the value of `my_price`.
+
+Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100 to get the dollar value.
 
 _prelude_
 ```
@@ -243,6 +255,8 @@ results
 
 #### an item quantity equals
 
+This filter iterates through an array of `line_item`s, checking to see if any line item quantity _is equal to_ the value of `my_quantity`.
+
 _prelude_
 ```
 {% assign my_quantity = "5" | times: 1 %}
@@ -277,6 +291,8 @@ results
 
 #### an item quantity is greater than
 
+This filter iterates through an array of `line_item`s, checking to see if any line item quantity _is greater than_ the value of `my_quantity`.
+
 _prelude_
 ```
 {% assign my_quantity = "5" | times: 1 %}
@@ -310,6 +326,8 @@ results
 ```
 
 #### all item product titles equal
+
+This filter iterates through an array of `line_item`s, checking to see if all product titles _are equal to_ the value of `my_title`.
 
 _prelude_
 ```
@@ -347,6 +365,8 @@ results
 
 #### the total price equals
 
+This filter checks to see if the total price of an order _is equal to_ the value of `my_price`.
+
 Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100.
 
 _prelude_
@@ -365,6 +385,8 @@ total_price == my_price
  
 #### the total price is greater than
 
+This filter checks to see if the total price of an order _is greater than_ the value of `my_price`.
+
 Note that a price of `10000` is the amount in cents, and so will be interpreted as $100.00. Prices will always be divided by 100.
 
 _prelude_
@@ -382,6 +404,8 @@ total_price > my_price
 ```
 
 #### the product tags contain all of these tags (case sensitive)
+
+This filter iterates through a array of tags (strings), checking to see if all of the tags held in `my_tags` are present.
 
 _prelude_
 ```
@@ -419,6 +443,8 @@ results
  
 #### the product tags contain any of these tags (case sensitive)
 
+This filter iterates through a array of tags (strings), checking to see if any of the tags held in `my_tags` are present.
+
 _prelude_
 ```
 {% assign my_tags = "comma-separated, tags" | split: ', ' %}
@@ -453,6 +479,8 @@ results
 
 #### the title equals
 
+This filter checks to see if the title of a product _is equal to_ the value of `my_title`.
+
 _prelude_
 ```
 {% assign my_title = "Sample Title" %}
@@ -467,6 +495,8 @@ title == my_title
 ```
 
 #### the title contains
+
+This filter checks to see if the title of a product _contains_ the value of `my_title`.
 
 _prelude_
 ```
