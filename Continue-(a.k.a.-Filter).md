@@ -1,3 +1,9 @@
+This action is available for all event classes.
+
+This action acts as a filter for an action sequence. Add filters to this action just as you would to any other action, the difference is that instead of just moving on to the next action if the filters don't all pass, the ifshop will stop moving down action sequence and no more actions will be executed. If all of the filters do pass, the ifshop will proceed down the action sequence as normal.
+
+This effectively allows you to consolidate conditions that you would otherwise need to apply to every action individually.
+
 ## Custom Conditions
 
 This is a super cool feature. I'm glad you're here. Let's get started.
