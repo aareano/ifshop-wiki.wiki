@@ -22,7 +22,7 @@ _Hint: A rule's "last active" date was when it was last triggered by its event._
 
 ### Dashboard
 
-This page gives lets you know what ifshop has been up to. The graph shows you how many actions (not rules) have been executed in a particular time frame (blue indicates ifshop was able to execute the action successfully, red indicates failure).
+This page lets you know what ifshop has been up to. The graph shows you how many actions (not rules) have been executed in a particular time frame (blue indicates ifshop was able to execute the action successfully, red indicates failure).
 
 On the right, the activity log shows you a timeline of the actions that have occurred most recently. The colored circle indicates whether ifshop was able to execute the action successfully (green) or not (red). Each item in the activity log has a menu that allows you to permanently delete the item, or navigate to the rule that contains that action.
 
