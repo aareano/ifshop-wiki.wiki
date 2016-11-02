@@ -6,7 +6,7 @@ Emails have 6 text fields:
 * **From**
   * This field is not editable - emails will always be sent from an ifshop address.
 * **Reply To**
-  * This field is the 'To' address(es) that a reply email would be sent to. This should probably be your shop's customer-facing contact address or something similar.
+  * Address(es) in this field will receive reply-to or reply-all messages from the email recipient. If you're sending a customer an email, this should probably be your shop's customer-facing contact address or something similar.
   * Try this: `{{ shop.email }}`
 * **To**
 * **Cc**
@@ -14,23 +14,15 @@ Emails have 6 text fields:
 * **Subject**
 * **Body**
 
-The following fields support multiple (comma-separated) addresses:
-* **Reply To**
-* **To**
-* **Cc**
-* **Bcc**
+_Hint: All address fields support multiple (comma-separated) addresses._
 
-_Warning: Invalid addresses will be removed from the field upon sending or preview._
+_Warning: Invalid addresses will be removed upon sending or preview._
 
-The following fields must have at least one address in them for the email to be sent:
-* **Reply To**
-* **To**
-
-_Warning: If all the the 'To' addresses are removed, the email will not be sent at all, though the entry will appear in your activity log._
+_Warning: The email will never be sent unless both **Reply To** and **To** have at least one valid address each. An entry may still appear in your activity log if this happens, but don't be fooled!_
 
 ### Test Emails
 
-You can use the "Send test email" button and popover to send yourself or someone else a test email to see what your email would like in an email client. The test email is only sent to the email address you specify in the popover - it is not sent to any of the email addresses in **Reply To**, **To**, **Cc**, or **Bcc**.
+You can use the **Send test email** button and popover to send yourself or someone else a test email to see what your email would like in an email client. The test email is only sent to the email address you specify in the popover - it is not sent to any of the email addresses listed in any of the other address fields.
 
 ### Helpful Hints
 
