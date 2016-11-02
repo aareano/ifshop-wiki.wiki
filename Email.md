@@ -40,9 +40,9 @@ Since ifshop is not hosted by shopify itself, URLs need to be [absolute instead 
 
 All fields have pretty close to full support for liquid templating ([docs](https://help.shopify.com/themes/liquid)). For exact details on what's support and what isn't, here's the [spec](https://github.com/aareano/ifshop-wiki/wiki/Liquid-Support).
 
-_Worthwhile: Shopify put together a [tutorial](https://help.shopify.com/manual/sell-online/notifications/edit-template) on building email templates._
+_Hint: Shopify put together a [tutorial](https://help.shopify.com/manual/sell-online/notifications/edit-template) on building email templates._
 
-_Worthwhile: For examples on email templates, check out your shop's notification settings page at Settings > Notifications._
+_Hint: For examples on email templates, check out your shop's notification settings page in your shop's admin at **Settings** > **Notifications**._
 
 #### Global Shop Liquid Variables
 
@@ -68,7 +68,7 @@ _Roadmap: Eventually, you'll be able to add, remove and edit entries for your sh
 
 Depending on the event class, different liquid drops are exposed for use in the email template. To see which liquid drops are defined for which event, check out the **Event Classes** section on the right.
 
-If the event class is "customers", here's an example snippet you could use.
+If the event class is **[Customers](https://github.com/aareano/ifshop-wiki/wiki/Customers)**, here's an example snippet you could use.
 
 _Input_
 ```html
