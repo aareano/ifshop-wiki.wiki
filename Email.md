@@ -20,7 +20,7 @@ The following fields support multiple (comma-separated) addresses:
 * **Cc**
 * **Bcc**
 
-_Warning: Invalid will be removed from the field upon sending or preview._
+_Warning: Invalid addresses will be removed from the field upon sending or preview._
 
 The following fields must have at least one address in them for the email to be sent:
 * **Reply To**
