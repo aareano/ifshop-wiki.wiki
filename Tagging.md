@@ -9,14 +9,19 @@ There are 6 tagging actions:
 
 Each of these behave the same way:
 
-Write the tags you want to add or remove for the entity (customer, product, or order) in the test field available in the rule's [edit page](https://github.com/aareano/ifshop-wiki/wiki/Rules). To add or remove multiple tags, write each tag separated with a comma. ifshop will automatically adjust your text in the text field to ensure that it is valid. When the rule is triggered, ifshop will add or remove tags according to the rule you configured.
+Write the tags you want to add to/remove from the entity (customer, product, or order) in the text field in the lower portion of the tagging action you want to edit. To add or remove multiple tags with a single action, write a list of tags separated with a comma. Examples:
+* first-time-customer
+* high-priority, 1000-club, 5-year-customer
 
-#### Adding tags
-* Once the rule has taken action, all of the tags that are listed in the rule will be on the shopify entity (customer, product, or order). Tags will not be duplicated if the tag you want to add is already present.
-* Tags will never be removed with an tag-adding action.
-* If the entity already has all of the tags you want to add, the rule will take no action. This means the rule occurrence will not be added to your ifshop activity log since the rule didn't actually make any changes.
+_Hint: ifshop will automatically format your text in the text field to ensure that it is valid._
 
-#### Removing tags
-* Once the rule has taken action, none of the tags that are listed in the rule will be on the shopify entity (customer, product, or order).
-* Tags will never be added with an tag-removing action.
-* If the entity has none of the tags you want to remove, the rule will take no action. This means the rule occurrence will not be added to your ifshop activity log since the rule didn't actually make any changes.
+#### Notes about adding tags
+Tags will not (indeed, cannot) be duplicated, so if you try to add a tag that's already present on the customer/product/order, the action will still run (and consequently appear in your activity log), but it will have no effect.
+
+Tags will never be removed with an tag-adding action.
+
+#### Notes about removing tags
+
+If the entity has none of the tags you want to remove, the action will still run (and consequently appear in your activity log), but it will have no effect.
+
+Tags will never be added with an tag-removing action.
