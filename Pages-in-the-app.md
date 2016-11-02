@@ -3,22 +3,22 @@ All of the following pages are accessible from the navigation drawer.
 ### Rules
 
 This page shows all of your rules grouped by event class. There are 12 event classes:
-* Carts
-* Checkouts
-* Collections
-* Customers
-* Customer Groups
-* Fulfillments
-* Fulfillment Events
-* Orders
-* Order Transactions
-* Products
-* Refunds
-* Shop
+* [Carts](https://github.com/aareano/ifshop-wiki/wiki/Carts)
+* [Checkouts](https://github.com/aareano/ifshop-wiki/wiki/Checkouts)
+* [Collections](https://github.com/aareano/ifshop-wiki/wiki/Collections)
+* [Customers](https://github.com/aareano/ifshop-wiki/wiki/Customers)
+* [Customer Groups](https://github.com/aareano/ifshop-wiki/wiki/Customer-Groups)
+* [Fulfillments](https://github.com/aareano/ifshop-wiki/wiki/Fulfillments)
+* [Fulfillment Events](https://github.com/aareano/ifshop-wiki/wiki/Fulfillment-Events)
+* [Orders](https://github.com/aareano/ifshop-wiki/wiki/Orders)
+* [Order Transactions](https://github.com/aareano/ifshop-wiki/wiki/Order-Transactions)
+* [Products](https://github.com/aareano/ifshop-wiki/wiki/Products)
+* [Refunds](https://github.com/aareano/ifshop-wiki/wiki/Refunds)
+* [Shop](https://github.com/aareano/ifshop-wiki/wiki/Shop)
 
 From this page you have some options to edit rules in place, or you can click into a rule to access its [edit page](https://github.com/aareano/ifshop-wiki/wiki/Rules).
 
-_Definition: A rule's "last active" date was when it was last triggered by its event._
+_Hint: A rule's "last active" date was when it was last triggered by its event._
 
 ### Dashboard
 
