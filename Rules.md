@@ -53,7 +53,7 @@ For details on each type of action, check out the **Actions** section on the rig
 Action filters are part of what make ifshop really useful. Instead of executing each action in the sequence every time the rule is triggered, you can focus in on the events you really care about. An action will not execute unless all of its filters evaluate to true -- if not all filters are true, ifshop will skip over that action and move on to the next one (with the exception of the "continue" action). Click the **+** button to add a filter, then adjust it to your preference:
 * To negate a filter, click the "If" or "Unless" button on the left.
 * Select the filter you'd like from the drop down menu and fill in the details to the right of the drop down.
-* If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to write your own filter using liquid (examples of custom filters are coming soon!).
+* If there isn't a filter in the drop down menu that meets your needs, use the "custom..." selection to [write your own filter using liquid](https://github.com/aareano/ifshop-wiki/wiki/Continue-(a.k.a.-Filter)#custom-conditions).
 
 _Feature: All action filter fields support liquid! For example, you could have a filter that said: "If the customer's email equals: {{ customer.email }}", which would always evaluate to true._
 
