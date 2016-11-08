@@ -415,8 +415,6 @@ _prelude_
 
 {% for tag in my_tags %}
 
-  {% assign tag = ', ' | append: tag | append: ', ' %}
-
   {% if product.tags contains tag %}
     {% assign result = true %}
   {% else %}
@@ -450,8 +448,6 @@ _prelude_
 {% assign my_tags = "comma-separated, tags" | split: ', ' %}
 
 {% for tag in my_tags %}
-
-  {% assign tag = ', ' | append: tag | append: ', '%}
 
   {% if product.tags contains tag %}
     {% assign result = true %}
