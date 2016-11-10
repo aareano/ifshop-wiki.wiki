@@ -23,7 +23,7 @@ Event Classes
 - [[Order Transactions]]
 - [[Products]]
 - [[Refunds]]
-- [[Shop]]
+- [[Shops]]
 
 Actions
 ===============
