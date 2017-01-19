@@ -39,7 +39,6 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * [checkout.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_lines)
 * [checkout.tax_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_price)
 * [checkout.total_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttotal_price)
-* [checkout.transaction](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttransaction)
 * [checkout.transactions](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttransactions)
 
 ***
