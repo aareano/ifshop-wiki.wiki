@@ -3,7 +3,6 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 #### additional properties
 * `checkout.customer`
 * `checkout.shop`
-* `checkout.transaction`
 
 #### missing properties
 * `checkout.attributes`
