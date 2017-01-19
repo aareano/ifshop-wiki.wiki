@@ -211,7 +211,7 @@ Returns the shipping address of the checkout.
 
 #### `checkout.shipping_method`
 
-Returns the shipping method of the checkout.
+Returns `checkout.shipping_methods.first`.
 
 ***
 
