@@ -68,6 +68,7 @@ The following properties are available in Shopify's email templates, but are not
 * [order.shipping_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_price)
 * [order.shop](https://github.com/aareano/ifshop-wiki/wiki/order#ordershop)
 * [order.subtotal_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordersubtotal_price)
+* [order.tags](https://github.com/aareano/ifshop-wiki/wiki/order#ordertags)
 * [order.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/order#ordertax_lines)
 * [order.tax_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordertax_price)
 * [order.total_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordertotal_price)
@@ -447,6 +448,28 @@ Returns the shop drop.
 #### `order.subtotal_price`
 
 Returns the subtotal price of an order. Use a money filter to show the result as a monetary amount.
+
+***
+
+#### `order.tags`
+
+Returns an array of all of the order's tags. The tags are returned in no particular order.
+
+
+_Input_
+```html
+{% for tag in order.tags %}
+    {{ tag }}
+{% endfor %}
+```
+
+_Output_
+```hmtl
+sale
+leather
+special
+new
+```
 
 ***
 
