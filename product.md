@@ -6,6 +6,7 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### missing properties
 * `product.selected_variant`
 * `product.selected_or_first_available_variant`
+* `product.collections`
 
 #### altered properties
 * `product.options`
@@ -13,7 +14,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 ***
 
 * [product.available](https://github.com/aareano/ifshop-wiki/wiki/product#productavailable)
-* [product.collections](https://github.com/aareano/ifshop-wiki/wiki/product#productcollections)
 * [product.compare_at_price_max](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_max)
 * [product.compare_at_price_min](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_min)
 * [product.compare_at_price_varies](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_varies)
@@ -44,30 +44,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### `product.available`
 
 Returns `true` if a product is available for purchase. Returns `false` if all of the products variants' inventory_quantity values are zero or less, and their inventory_policy is not set to "Allow users to purchase this item, even if it is no longer in stock."
-
-***
-
-#### `product.collections`
-
-Returns an array of all of the collections a product belongs to.
-
-_Input_
-```html
-This product belongs in the following collections:
-
-{% for collection in product.collections %}
-    {{ collection.title }}
-{% endfor %}
-```
-
-_Output_
-```html
-This product belongs in the following collections:
-
-Sale
-Shirts
-Spring
-```
 
 ***
 
