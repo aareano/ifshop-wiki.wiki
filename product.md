@@ -7,6 +7,9 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 * `product.selected_variant`
 * `product.selected_or_first_available_variant`
 * `product.collections`
+* `product.compare_at_price_max`
+* `product.compare_at_price_min`
+* `product.compare_at_price_varies`
 
 #### altered properties
 * `product.options`
@@ -14,9 +17,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 ***
 
 * [product.available](https://github.com/aareano/ifshop-wiki/wiki/product#productavailable)
-* [product.compare_at_price_max](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_max)
-* [product.compare_at_price_min](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_min)
-* [product.compare_at_price_varies](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_varies)
 * [product.content](https://github.com/aareano/ifshop-wiki/wiki/product#productcontent)
 * [product.description](https://github.com/aareano/ifshop-wiki/wiki/product#productdescription)
 * [product.featured_image](https://github.com/aareano/ifshop-wiki/wiki/product#productfeatured_image)
@@ -44,24 +44,6 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### `product.available`
 
 Returns `true` if a product is available for purchase. Returns `false` if all of the products variants' inventory_quantity values are zero or less, and their inventory_policy is not set to "Allow users to purchase this item, even if it is no longer in stock."
-
-***
-
-#### `product.compare_at_price_max`
-
-Returns the highest compare at price. Use one of the money filters to return the value in a monetary format.
-
-***
-
-#### `product.compare_at_price_min`
-
-Returns the lowest compare at price. Use one of the money filters to return the value in a monetary format.
-
-***
-
-#### `product.compare_at_price_varies`
-
-Returns `true` if the compare_at_price_min is different from the compare_at_price_max. Returns `false` if they are the same.
 
 ***
 
