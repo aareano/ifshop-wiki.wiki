@@ -1,10 +1,12 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/line_item).
 
 #### additional properties
-_none_
+* `line_item.fulfillable_quantity`
+* `line_item.fulfillment_status`
 
 #### missing properties
 * `line_item.properties`
+* `line_item.fulfillment`
 
 #### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#line-item)
 The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
@@ -15,7 +17,7 @@ The following properties are available in Shopify's email templates, but are not
 ***
 
 * [line_item.discounts](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemdiscounts)
-* [line_item.fulfillment](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemfulfillment)
+* [line_item.fulfillable_quantity](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemfulfillable_quantity)
 * [line_item.fulfillment_service](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemfulfillment_service)
 * [line_item.gift_card](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemgift_card)
 * [line_item.grams](https://github.com/aareano/ifshop-wiki/wiki/line_item#line_itemgrams)
@@ -57,9 +59,27 @@ Returns the fulfillment of the line item.
 
 ***
 
+#### `line_item.fulfillable_quantity`
+
+Returns the amount available to fulfill. This is the `quantity - max(refunded_quantity, fulfilled_quantity) - pending_fulfilled_quantity - open_fulfilled_quantity`.
+
+***
+
 #### `line_item.fulfillment_service`
 
 Returns the fulfillment service associated with the line item's variant. Line items that have no fulfillment service will return manual.
+
+
+***
+
+#### `line_item.fulfillment_status`
+
+Returns how far along an order is in terms line items fulfilled. Valid values are:
+
+* `"fulfilled"`
+* `"null"`
+* `"partial"`
+
 
 ***
 
