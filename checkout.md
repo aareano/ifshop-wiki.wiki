@@ -3,16 +3,17 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 #### additional properties
 * `checkout.customer`
 * `checkout.shop`
-* `checkout.transaction`
+* `checkout.gift_card`
 
 #### missing properties
 * `checkout.attributes`
+* `checkout.applied_gift_cards`
+* `checkout.gift_card_amount`
 
 ***
 
 ## Properties
 
-* [checkout.applied_gift_cards](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutapplied_gift_cards)
 * [checkout.billing_address](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutbilling_address)
 * [checkout.buyer_accepts_marketing](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutbuyer_accepts_marketing)
 * [checkout.customer](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutcustomer)
@@ -20,7 +21,7 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * [checkout.discounts_amount](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutdiscounts_amount)
 * [checkout.discounts_savings](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutdiscounts_savings)
 * [checkout.email](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutemail)
-* [checkout.gift_cards_amount](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutgift_cards_amount)
+* [checkout.gift_card](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutgift_card)
 * [checkout.id](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutid)
 * [checkout.line_items](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutline_items)
 * [checkout.name](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkoutname)
@@ -39,7 +40,6 @@ This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/
 * [checkout.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_lines)
 * [checkout.tax_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttax_price)
 * [checkout.total_price](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttotal_price)
-* [checkout.transaction](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttransaction)
 * [checkout.transactions](https://github.com/aareano/ifshop-wiki/wiki/checkout/#checkouttransactions)
 
 ***
@@ -132,9 +132,9 @@ Returns the email used during the checkout.
 
 ***
 
-#### `checkout.gift_cards_amount`
+#### `checkout.gift_card`
 
-Returns the amount paid in gift cards of the checkout. Use one of the money filters to return the value in a monetary format.
+Returns whether or not a gift card was used for any of the line items in the checkout.
 
 ***
 
@@ -212,7 +212,7 @@ Returns the shipping address of the checkout.
 
 #### `checkout.shipping_method`
 
-Returns the shipping method of the checkout.
+Returns `checkout.shipping_methods.first`.
 
 ***
 

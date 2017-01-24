@@ -8,6 +8,10 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 #### missing properties
 * `product.selected_variant`
 * `product.selected_or_first_available_variant`
+* `product.collections`
+* `product.compare_at_price_max`
+* `product.compare_at_price_min`
+* `product.compare_at_price_varies`
 
 #### altered properties
 * `product.options`

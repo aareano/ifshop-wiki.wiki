@@ -73,4 +73,4 @@ Returns the total price of all of the items in the cart.
 
 #### `cart.total_weight`
 
-Returns the total weight of all of the items in the cart.
+Returns the total weight of all of the items in the cart in grams.

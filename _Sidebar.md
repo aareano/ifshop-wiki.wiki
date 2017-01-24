@@ -63,3 +63,9 @@ Liquid Drops
 - [[tax_line]]
 - [[transaction]]
 - [[variant]]
+
+
+Liquid Filters
+===============
+- [[Array Filters]]
+- [[Date Filters]]
