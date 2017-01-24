@@ -27,7 +27,7 @@ Event Classes
 
 Actions
 ===============
-- [[Modify Resource]]
+- [[Modify A Value]]
 - [[Tagging]]
 - [[Email]]
 - [[Continue (a.k.a. Filter)]]
