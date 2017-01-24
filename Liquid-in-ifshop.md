@@ -6,14 +6,21 @@ To see which liquid drops and attributes are defined for which rule events, chec
 
 #### additional filters
 The documentation for these filters is coming soon!
+* `add_seconds`
 * `apply_operation`
 * `compact`
 * `currency`
+* `difference`
 * `each`
 * `empty?`
 * `escape_once`
+* `pop`
+* `push`
 * `sort_natural`
+* `sub_seconds`
+* `symmetric_difference`
 * `to_handle`
+* `union`
 * `url_decode`
 * `weight`
 

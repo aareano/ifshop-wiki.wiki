@@ -2,6 +2,8 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 
 #### additional properties
 * `product.shop`
+* `product.published_at`
+* `product.published_scope`
 
 #### missing properties
 * `product.selected_variant`
@@ -12,32 +14,36 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 
 ***
 
-* [product.available](https://github.com/aareano/ifshop-wiki/wiki/product#productavailable)
-* [product.collections](https://github.com/aareano/ifshop-wiki/wiki/product#productcollections)
-* [product.compare_at_price_max](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_max)
-* [product.compare_at_price_min](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_min)
-* [product.compare_at_price_varies](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_varies)
-* [product.content](https://github.com/aareano/ifshop-wiki/wiki/product#productcontent)
-* [product.description](https://github.com/aareano/ifshop-wiki/wiki/product#productdescription)
-* [product.featured_image](https://github.com/aareano/ifshop-wiki/wiki/product#productfeatured_image)
-* [product.first_available_variant](https://github.com/aareano/ifshop-wiki/wiki/product#productfirst_available_variant)
-* [product.handle](https://github.com/aareano/ifshop-wiki/wiki/product#producthandle)
-* [product.id](https://github.com/aareano/ifshop-wiki/wiki/product#productid)
-* [product.image](https://github.com/aareano/ifshop-wiki/wiki/product#productimage)
-* [product.images](https://github.com/aareano/ifshop-wiki/wiki/product#productimages)
-* [product.options](https://github.com/aareano/ifshop-wiki/wiki/product#productoptions)
-* [product.price](https://github.com/aareano/ifshop-wiki/wiki/product#productprice)
-* [product.price_max](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_max)
-* [product.price_min](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_min)
-* [product.price_varies](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_varies)
-* [product.shop](https://github.com/aareano/ifshop-wiki/wiki/product#productshop)
-* [product.tags](https://github.com/aareano/ifshop-wiki/wiki/product#producttags)
-* [product.template_suffix](https://github.com/aareano/ifshop-wiki/wiki/product#producttemplate_suffix)
-* [product.title](https://github.com/aareano/ifshop-wiki/wiki/product#producttitle)
-* [product.type](https://github.com/aareano/ifshop-wiki/wiki/product#producttype)
-* [product.url](https://github.com/aareano/ifshop-wiki/wiki/product#producturl)
-* [product.variants](https://github.com/aareano/ifshop-wiki/wiki/product#productvariants)
-* [product.vendor](https://github.com/aareano/ifshop-wiki/wiki/product#productvendor)
+A * indicates the field is modifiable.
+
+* [`product.available`](https://github.com/aareano/ifshop-wiki/wiki/product#productavailable)
+* [`product.collections`](https://github.com/aareano/ifshop-wiki/wiki/product#productcollections)
+* [`product.compare_at_price_max`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_max)
+* [`product.compare_at_price_min`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_min)
+* [`product.compare_at_price_varies`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_varies)
+* [`product.content`](https://github.com/aareano/ifshop-wiki/wiki/product#productcontent)
+* [`product.description`](https://github.com/aareano/ifshop-wiki/wiki/product#productdescription)
+* [`product.featured_image`](https://github.com/aareano/ifshop-wiki/wiki/product#productfeatured_image)
+* [`product.first_available_variant`](https://github.com/aareano/ifshop-wiki/wiki/product#productfirst_available_variant)
+* [`product.handle`](https://github.com/aareano/ifshop-wiki/wiki/product#producthandle)
+* [`product.id`](https://github.com/aareano/ifshop-wiki/wiki/product#productid)
+* [`product.image`](https://github.com/aareano/ifshop-wiki/wiki/product#productimage)
+* [`product.images`](https://github.com/aareano/ifshop-wiki/wiki/product#productimages)
+* [`product.options`](https://github.com/aareano/ifshop-wiki/wiki/product#productoptions)
+* [`product.price`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice)
+* [`product.price_max`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_max)
+* [`product.price_min`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_min)
+* [`product.price_varies`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_varies)
+* [`product.published_at`*](https://github.com/aareano/ifshop-wiki/wiki/product#productpublished_at)
+* [`product.published_scope`](https://github.com/aareano/ifshop-wiki/wiki/product#productpublished_scope)
+* [`product.shop`](https://github.com/aareano/ifshop-wiki/wiki/product#productshop)
+* [`product.tags`](https://github.com/aareano/ifshop-wiki/wiki/product#producttags)
+* [`product.template_suffix`](https://github.com/aareano/ifshop-wiki/wiki/product#producttemplate_suffix)
+* [`product.title`](https://github.com/aareano/ifshop-wiki/wiki/product#producttitle)
+* [`product.type`](https://github.com/aareano/ifshop-wiki/wiki/product#producttype)
+* [`product.url`](https://github.com/aareano/ifshop-wiki/wiki/product#producturl)
+* [`product.variants`](https://github.com/aareano/ifshop-wiki/wiki/product#productvariants)
+* [`product.vendor`](https://github.com/aareano/ifshop-wiki/wiki/product#productvendor)
 
 ***
 
@@ -86,6 +92,32 @@ Returns the lowest compare at price. Use one of the money filters to return the 
 #### `product.compare_at_price_varies`
 
 Returns `true` if the compare_at_price_min is different from the compare_at_price_max. Returns `false` if they are the same.
+
+***
+
+#### `product.published_at`*
+
+Returns the date of when this product was published.
+
+**Update Instructions:**
+
+Use the date filter with `"%F %R %z"`. Keep in mind this date will be evaluated in the UTC time zone, so adjust it as needed (use the date filters)..
+
+_Input_
+```html
+{{ my_publishing_date | date: "%F %R %z" }}
+```
+
+_Output_
+```html
+"2017-01-23 20:56 -0500"
+```
+
+***
+
+#### `product.published_scope`
+
+Returns the sales channels in which the product is visible (e.g. "global").
 
 ***
 

@@ -6,6 +6,8 @@ _none_
 #### missing properties
 * `variant.next_incoming_date`
 * `variant.selected`
+* `variant.incoming`
+* `variant.next_incoming_date`
 
 ***
 
@@ -14,11 +16,9 @@ _none_
 * [variant.compare_at_price](https://github.com/aareano/ifshop-wiki/wiki/variant#variantcompare_at_price)
 * [variant.id](https://github.com/aareano/ifshop-wiki/wiki/variant#variantid)
 * [variant.image](https://github.com/aareano/ifshop-wiki/wiki/variant#variantimage)
-* [variant.incoming](https://github.com/aareano/ifshop-wiki/wiki/variant#variantincoming)
 * [variant.inventory_management](https://github.com/aareano/ifshop-wiki/wiki/variant#variantinventory_management)
 * [variant.inventory_policy](https://github.com/aareano/ifshop-wiki/wiki/variant#variantinventory_policy)
-* [variant.inventory_quantity](https://github.com/aareano/ifshop-wiki/wiki/variant#variantinventory_quantity)
-* [variant.next_incoming_date](https://github.com/aareano/ifshop-wiki/wiki/variant#variantnext_incoming_date)
+* [variant.inventory_quantity](https://github.com/aareano/ifshop-wiki/wiki/variant#variantinventory_quantity)variant#variantinventory_quantity)
 * [variant.option1](https://github.com/aareano/ifshop-wiki/wiki/variant#variantoption1)
 * [variant.option2](https://github.com/aareano/ifshop-wiki/wiki/variant#variantoption2)
 * [variant.option3](https://github.com/aareano/ifshop-wiki/wiki/variant#variantoption3)
@@ -72,12 +72,6 @@ _Output_
 ```html
 products/red-shirt.jpeg
 ```
-
-***
-
-#### `variant.incoming`
-
-Returns `true` if the variant has incoming inventory.
 
 ***
 
