@@ -3,7 +3,7 @@ The **Checkout** event class contains the following events:
 * a checkout is updated
 * a checkout is deleted
 
-The `checkout` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+The `checkout` drop is the root drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
 **Example Usage:** To access the provice (or state) of the default address of the customer to whom the checkout belongs, you would use `checkout.customer.default_address.provice`.
 
