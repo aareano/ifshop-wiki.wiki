@@ -5,24 +5,7 @@ To see which liquid drops and attributes are defined for which rule events, chec
 **If Liquid is new to you, learn the basics from Shopify's docs [here](https://help.shopify.com/themes/liquid/basics).** The liquid filters, liquid objects (referred to as "drops" in ifshop's documentation), and liquid tags described in Shopify's docs are mirrored in ifshop with the following exceptions:
 
 #### additional filters
-The documentation for these filters is coming soon!
-* `add_seconds`
-* `apply_operation`
-* `compact`
-* `currency`
-* `difference`
-* `each`
-* `empty?`
-* `escape_once`
-* `pop`
-* `push`
-* `sort_natural`
-* `sub_seconds`
-* `symmetric_difference`
-* `to_handle`
-* `union`
-* `url_decode`
-* `weight`
+These are found on their appropriate page, found under "Filters" in the table of contents.
 
 #### missing filters
 * `asset_img_url`
@@ -63,17 +46,7 @@ The documentation for these filters is coming soon!
 * `within`
 
 #### additional drops
-* `billing_address`
-* `customer_group`
-* `default_address`
-* `fulfillment_event`
-* `fulfillment_line_item`
-* `payment_details`
-* `product_option`
-* `receipt`
-* `refund`
-* `refund_line_item`
-* `shipping_address`
+These are found on their appropriate page, found under "Drops" in the table of contents.
 
 #### missing drops
 * `article`
