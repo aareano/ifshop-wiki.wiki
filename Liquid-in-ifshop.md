@@ -5,7 +5,7 @@ To see which liquid drops and attributes are defined for which rule events, chec
 **If Liquid is new to you, learn the basics from Shopify's docs [here](https://help.shopify.com/themes/liquid/basics).** The liquid filters, liquid objects (referred to as "drops" in ifshop's documentation), and liquid tags described in Shopify's docs are mirrored in ifshop with the following exceptions:
 
 #### additional filters
-These are found on their appropriate page, found under "Filters" in the table of contents.
+These are found on their appropriate page, found under "Liquid Filters" in the table of contents.
 
 #### missing filters
 * `asset_img_url`
@@ -46,7 +46,7 @@ These are found on their appropriate page, found under "Filters" in the table of
 * `within`
 
 #### additional drops
-These are found on their appropriate page, found under "Drops" in the table of contents.
+These are found on their appropriate page, found under "Liquid Drops" in the table of contents.
 
 #### missing drops
 * `article`
