@@ -4,7 +4,7 @@ The **Cart** event class contains the following events:
 
 The `cart` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
-**Example Usage:** To access the product image of one of the first line item in the the cart, you would use `line_items[0].product.image`.
+**Example Usage:** To access the product image of one of the first line item in the the cart, you would use `cart.items[0].product.image`.
 
 ```
 cart
