@@ -5,9 +5,9 @@ The **Customer** event class contains the following events:
 * a customer is updated
 * a customer is deleted
 
-The `customer` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+The `customer` drop is the root drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
-**Example Usage:** To access the price of the first shipping method of the last order of the customer, you would use `last_order.shipping_methods[0].price`.
+**Example Usage:** To access the price of the first shipping method of the last order of the customer, you would use `customer.last_order.shipping_methods[0].price`.
 
 ```
 customer
