@@ -73,7 +73,7 @@ If the event class is **[Customers](https://github.com/aareano/ifshop-wiki/wiki/
 _Input_
 ```html
 <p>
-    Welcome, {{ name }}, to {{ shop.name }}!
+    Welcome, {{ customer.name }}, to {{ shop.name }}!
 </p>
 <p>
     <a href="{{ shop.url }} style="color: {{ shop.email_accent_color }}">Come visit!</a>
