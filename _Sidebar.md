@@ -9,6 +9,7 @@ ifshop
 - [[Liquid in ifshop]]
 - [[Subscription]]
 - [[Changelog]]
+- [[Infinite Loops]]
 
 Event Classes
 ===============
