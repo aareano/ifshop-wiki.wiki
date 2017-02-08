@@ -1,6 +1,6 @@
 An infinite loop occurs when an action triggers itself. Consider the following:
 
-> You've just put together a rule whose event is "a product is updated". You now create an action to "increase all variant prices by 10%", and you forget to filter the action in any way. The next day you go in and update one of your products, which, predictably triggers your rule. The action on the rule increases the price, as expected, but now, that since increasing the price is a product update, the action has **triggered your rule again!**
+> You've just put together a rule whose event is "a product is updated". You now create an action to "increase all variant prices by 10%", and you forget to filter the action in any way. The next day you go in and update one of your products, which, predictably triggers your rule. The action on the rule increases the price, as expected, but now, that since increasing the price is a product update, the action has **triggered your rule again!** Dear dios!
 
 You can see where this would go: each update triggers the rule and causes the product to update yet again (by increasing its price), which again triggers the rule and so on. _Fortunately_, infinite loops are easy to avoid, you just have to put in an appropriate filter. Let's see an example:
 
