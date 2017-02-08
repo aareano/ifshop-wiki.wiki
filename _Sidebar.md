@@ -70,3 +70,4 @@ Liquid Filters
 ===============
 - [[Array Filters]]
 - [[Date Filters]]
+- [[Json Filters]]
