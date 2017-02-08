@@ -1,7 +1,7 @@
 The **Refund** event class contains the following events:
 * an refund is created
 
-The `order` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+The `refund` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
 **Example Usage:** To acces the note on the refund of the order, you would use `refund.note`.
 

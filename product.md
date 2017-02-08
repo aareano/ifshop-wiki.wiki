@@ -1,9 +1,12 @@
 This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/objects/product).
 
 #### additional properties
-* `product.shop`
+* `product.body_html`
+* `product.product_type`
+* `product.publish_on`
 * `product.published_at`
 * `product.published_scope`
+* `product.shop`
 
 #### missing properties
 * `product.selected_variant`
@@ -18,18 +21,11 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 
 ***
 
-A * indicates the field is modifiable.
-
 * [`product.available`](https://github.com/aareano/ifshop-wiki/wiki/product#productavailable)
+* [`product.body_html`](https://github.com/aareano/ifshop-wiki/wiki/product#productbody_html)
 * [`product.collections`](https://github.com/aareano/ifshop-wiki/wiki/product#productcollections)
-* [`product.compare_at_price_max`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_max)
-* [`product.compare_at_price_min`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_min)
-* [`product.compare_at_price_varies`](https://github.com/aareano/ifshop-wiki/wiki/product#productcompare_at_price_varies)
-* [`product.content`](https://github.com/aareano/ifshop-wiki/wiki/product#productcontent)
-* [`product.description`](https://github.com/aareano/ifshop-wiki/wiki/product#productdescription)
-* [`product.featured_image`](https://github.com/aareano/ifshop-wiki/wiki/product#productfeatured_image)
 * [`product.first_available_variant`](https://github.com/aareano/ifshop-wiki/wiki/product#productfirst_available_variant)
-* [`product.handle`](https://github.com/aareano/ifshop-wiki/wiki/product#producthandle)
+* [`product.handle`*](https://github.com/aareano/ifshop-wiki/wiki/product#producthandle)
 * [`product.id`](https://github.com/aareano/ifshop-wiki/wiki/product#productid)
 * [`product.image`](https://github.com/aareano/ifshop-wiki/wiki/product#productimage)
 * [`product.images`](https://github.com/aareano/ifshop-wiki/wiki/product#productimages)
@@ -39,21 +35,33 @@ A * indicates the field is modifiable.
 * [`product.price_min`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_min)
 * [`product.price_varies`](https://github.com/aareano/ifshop-wiki/wiki/product#productprice_varies)
 * [`product.published_at`*](https://github.com/aareano/ifshop-wiki/wiki/product#productpublished_at)
-* [`product.published_scope`](https://github.com/aareano/ifshop-wiki/wiki/product#productpublished_scope)
+* [`product.published_scope`*](https://github.com/aareano/ifshop-wiki/wiki/product#productpublished_scope)
 * [`product.shop`](https://github.com/aareano/ifshop-wiki/wiki/product#productshop)
-* [`product.tags`](https://github.com/aareano/ifshop-wiki/wiki/product#producttags)
+* [`product.tags`*](https://github.com/aareano/ifshop-wiki/wiki/product#producttags)
 * [`product.template_suffix`](https://github.com/aareano/ifshop-wiki/wiki/product#producttemplate_suffix)
-* [`product.title`](https://github.com/aareano/ifshop-wiki/wiki/product#producttitle)
-* [`product.type`](https://github.com/aareano/ifshop-wiki/wiki/product#producttype)
+* [`product.title`*](https://github.com/aareano/ifshop-wiki/wiki/product#producttitle)
+* [`product.product_type`*](https://github.com/aareano/ifshop-wiki/wiki/product#product_type)
+* [`product.publish_on`*](https://github.com/aareano/ifshop-wiki/wiki/product#publish_on)
 * [`product.url`](https://github.com/aareano/ifshop-wiki/wiki/product#producturl)
 * [`product.variants`](https://github.com/aareano/ifshop-wiki/wiki/product#productvariants)
-* [`product.vendor`](https://github.com/aareano/ifshop-wiki/wiki/product#productvendor)
+* [`product.vendor`*](https://github.com/aareano/ifshop-wiki/wiki/product#productvendor)
+
+__*__ indicates the field can be updated.
 
 ***
 
 #### `product.available`
 
 Returns `true` if a product is available for purchase. Returns `false` if all of the products variants' inventory_quantity values are zero or less, and their inventory_policy is not set to "Allow users to purchase this item, even if it is no longer in stock."
+
+***
+
+#### `product.body_html`
+
+Returns the (HTML) description of the product.
+
+Alias: `product.content`
+Alias: `product.description`
 
 ***
 
@@ -81,65 +89,37 @@ Spring
 
 ***
 
-#### `product.compare_at_price_max`
-
-Returns the highest compare at price. Use one of the money filters to return the value in a monetary format.
-
-***
-
-#### `product.compare_at_price_min`
-
-Returns the lowest compare at price. Use one of the money filters to return the value in a monetary format.
-
-***
-
-#### `product.compare_at_price_varies`
-
-Returns `true` if the compare_at_price_min is different from the compare_at_price_max. Returns `false` if they are the same.
-
-***
-
 #### `product.published_at`*
 
 Returns the date of when this product was published.
 
 **Update Instructions:**
 
-Use the date filter with `"%F %R %z"`. Keep in mind this date will be evaluated in the UTC time zone, so adjust it as needed (use the date filters)..
+Use the `iso8601` filter. Keep in mind this date will be evaluated in the UTC time zone, so adjust the date object you pass into `iso8601` as needed with the [other date filters](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters).
+
+To unpublish the product, set this field to `nil`.
 
 _Input_
 ```html
-{{ my_publishing_date | date: "%F %R %z" }}
+{{ my_publishing_date | iso8601 }}
 ```
 
 _Output_
 ```html
-"2017-01-23 20:56 -0500"
+2017-02-03T01:47:10-05:00
 ```
 
 ***
 
-#### `product.published_scope`
+#### `product.published_scope`*
 
 Returns the sales channels in which the product is visible (e.g. "global").
 
-***
+**Update Instructions:**
 
-#### `product.content`
+This is a simple text field.
 
-Returns the description of the product. Alias for product.description.
-
-***
-
-#### `product.description`
-
-Returns the description of the product.
-
-***
-
-#### `product.featured_image`
-
-Returns the relative URL of the product's featured image.
+There may be limits on the scopes available - this is being clarified up with Shopify staff.
 
 ***
 
@@ -149,9 +129,13 @@ Returns the [variant](/themes/liquid/objects/variant/) object of the first produ
 
 ***
 
-#### `product.handle`
+#### `product.handle`*
 
 Returns the handle of a product.
+
+**Update Instructions:**
+
+Remember a handle is lowercase with any spaces and special characters replaced by hyphens (-). [Here are some details](https://help.shopify.com/themes/customization/collections/special-characters-in-handles).
 
 ***
 
@@ -161,29 +145,17 @@ Returns the id of the product.
 
 ***
 
-#### `product.images`
+#### `product.image`
 
-Returns an array of the product's images. Use the product_img_url filter to link to the product image on Shopify's Content Delivery Network.
+Returns the image associated with the product.
 
-_Input_
-```html
-{% for image in product.images %}
-    <img src="{{ image.src | product_img_url: 'medium' }}">
-{% endfor %}
-```
-
-_Output_
-```html
-<img src="//cdn.shopify.com/s/files/1/0087/0462/products/shirt14_medium.jpeg?v=1309278311" />
-<img src="//cdn.shopify.com/s/files/1/0087/0462/products/nice_shirt_medium.jpeg?v=1331480777">
-<img src="//cdn.shopify.com/s/files/1/0087/0462/products/aloha_shirt_medium.jpeg?v=1331481001">
-```
+Alias: `product.featured_image`
 
 ***
 
-#### `product.image`
+#### `product.images`
 
-The product.image object has the following attributes:
+Returns an array of the product's images.
 
 ***
 
@@ -219,19 +191,19 @@ _Output_
 
 #### `product.price`
 
-Returns the price of the product, or the price of the first variant. Use one of the money filters to return the value in a monetary format.
+Returns the price of the first variant. Use one of the money filters to return the value in a monetary format.
 
 ***
 
 #### `product.price_max`
 
-Returns the highest price of the product. Use one of the money filters to return the value in a monetary format.
+Returns the highest price of all the product's variants. Use one of the money filters to return the value in a monetary format.
 
 ***
 
 #### `product.price_min`
 
-Returns the lowest price of the product. Use one of the money filters to return the value in a monetary format.
+Returns the lowest price of all the product's variants. Use one of the money filters to return the value in a monetary format.
 
 ***
 
@@ -252,7 +224,7 @@ Returns the shop drop.
 
 ***
 
-#### `product.tags`
+#### `product.tags`*
 
 Returns an array of all of the product's tags. The tags are returned in alphabetical order.
 
@@ -270,6 +242,16 @@ leather
 sale
 special
 ```
+
+**Update Instructions:**
+
+If you try to update this field with custom liquid code, it is an easy field to update incorrectly, which can cause a lot of havoc in your store if you use tags regulaly. It is highly recommended that you use the "add tags" and "remove tags" options on the [Modify a value](https://github.com/aareano/ifshop-wiki/wiki/Modify-A-Value) action to update this field.
+
+Make extra sure to have comma-with-space separated tags for the add/remove tag options:
+
+**Good:** `my, tags, are-awesome`
+
+**Bad:** `my,  ,,  tags,are,awesome`
 
 ***
 
@@ -290,15 +272,50 @@ wholesale
 
 ***
 
-#### `product.title`
+#### `product.title`*
 
 Returns the title of the product.
 
+**Update Instructions:**
+
+None. This is a simple text field.
+
 ***
 
-#### `product.type`
+#### `product.product_type`*
 
 Returns the type of the product.
+
+Alias: `product.type`
+
+**Update Instructions:**
+
+None. This is a simple text field.
+
+***
+
+#### `product.publish_on`*
+
+This is a **write-only** (cannot be read) attribute of the product, **it is only used for updates.** `product.publish_on` is used to move the publishing date into the future.
+
+If a product is already published, setting this value in the future will not unpublish it. The recommended method is to set the `publish_on` value, then unpublish the product, in that order.
+
+Note that if the product is unpublished, setting the `publish_on` date for the current time or a time in the past will publish the product, but it will take some time (around a minute) for the effect to take. I don't know why this is - the vagaries of Shopify's API.
+
+**Update Instructions:**
+
+Use the `iso8601` filter. Keep in mind this date will be evaluated in the UTC time zone, so adjust the date object you pass into `iso8601` as needed with the [other date filters](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters).
+
+To unpublish the product, set this field to `nil`.
+
+_Input_
+```html
+{{ my_publishing_date | iso8601 }}
+```
+
+_Output_
+```html
+2017-02-03T01:47:10-05:00
 
 ***
 
@@ -324,6 +341,10 @@ Returns an array the product's variants.
 
 ***
 
-#### `product.vendor`
+#### `product.vendor`*
 
 Returns the vendor of the product.
+
+**Update Instructions:**
+
+None. This is a simple text field.

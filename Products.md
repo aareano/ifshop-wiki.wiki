@@ -3,9 +3,9 @@ The **Product** event class contains the following events:
 * a product is updated
 * a product is deleted
 
-The `product` drop is the top-level drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
+The `product` drop is the root drop that's defined for this class. Below is an example of the tree of liquid drops available to you.
 
-**Example Usage:** To access the image of the first variant of the product, you would use `variants[0].image`.
+**Example Usage:** To access the image of the first variant of the product, you would use `product.variants[0].image`.
 
 ```
 product
