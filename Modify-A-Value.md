@@ -1,7 +1,5 @@
-This action allows you to update many many different values on different objects on the fly.
+This action was released at midnight, the morning of Wednesday, February 8th, 2017.
 
-#### A word of warning
+The "modify a value" action allows you to apply updates to nearly every field that can be updated. This includes product titles, variant prices, tax policies, customer details, order emails, you name it! As with the filters, there is a custom configuration option for this action which gives you the incredible control to enact any update anywhere in your shop based on any data available.
 
-This action will generally trigger and cause an update on the object in question (say a particular product). If the event of action that caused the update is "a product is updated", then it will cause the action to run again, and so on in an infinite loop.
-
-This can be avoided by guarding your actions with conditions to prevent this kind of re-run behavior. Either 1) check if the change has already been made, or 2) (if it's the object has tags) tag the product with "if:edited" after the modify action has run and add a condition on the modify action checking for that tag.
+As a brief word of warning, this action can also cause infinite loops. These are not to be trifled with as they can use up your subscription action credits very quickly. Read [this article](https://github.com/aareano/ifshop-wiki/wiki/Infinite-Loops) on what exactly infinite loops are and how to avoid them.
