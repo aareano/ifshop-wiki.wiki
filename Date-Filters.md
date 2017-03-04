@@ -1,5 +1,5 @@
 
-These filters can be applied to dates, in addition to [Shopify's](https://help.shopify.com/themes/liquid/filters/additional-filters#date).
+These filters can be applied to date objects, in addition to [Shopify's](https://help.shopify.com/themes/liquid/filters/additional-filters#date).
 
 ***
 
@@ -82,12 +82,6 @@ _Output_
 
 ***
 
-#### `utc`
-
-Returns the date object converted to the UTC timezone.
-
-***
-
 #### `unix_timestamp`
 
 Returns the unix timestamp (second resolution) of a date object.
@@ -101,3 +95,9 @@ _Output_
 ```html
 1486107389
 ```
+
+***
+
+#### `utc`
+
+Returns the date object converted to the UTC timezone.
