@@ -3,12 +3,12 @@ These filters can be applied to date objects, in addition to [Shopify's](https:/
 
 ***
 
-* [`add_seconds`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#add_seconds)
-* [`iso8601`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#iso8601)
-* [`parse_date`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#parse_date)
-* [`sub_seconds`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#sub_seconds)
-* [`unix_timestamp`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#unix_timestamp)
-* [`utc`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#utc)
+* [`add_seconds`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#add_seconds)
+* [`iso8601`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#iso8601)
+* [`parse_date`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#parse_date)
+* [`sub_seconds`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#sub_seconds)
+* [`unix_timestamp`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#unix_timestamp)
+* [`utc`](https://github.com/aareano/ifshop-wiki/wiki/Date-Filters#utc)
 
 ***
 
