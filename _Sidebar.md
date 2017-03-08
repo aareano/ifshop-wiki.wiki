@@ -11,6 +11,10 @@ ifshop
 - [[Changelog]]
 - [[Infinite Loops]]
 
+Walkthroughs
+===============
+- [[Tag order with attribute]]
+
 Event Classes
 ===============
 - [[Carts]]
