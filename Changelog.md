@@ -1,4 +1,10 @@
-### v3, not yet published
+### v4, published 2/7/2017
+* Add support for custom email signatures
+  * You can now send email from any email address you control, with the exception of public email providers (e.g. Gmail, Yahoo!, etc.)
+* Add the "Modify a Resource" action
+  * You can now edit any editable data in your store - products, customers, orders, collections and more.
+
+### v3, published 1/13/2017
 * Update in how liquid data is accessed: allow for access through the top-level drop.
   * If the event class for a rule is "orders", you will be able to access the order's name with `order.name` in addition to `name`.
   * If the event class for a rule is "customers", you will be able to access the customer's email with `customer.email` in addition to `email`.
