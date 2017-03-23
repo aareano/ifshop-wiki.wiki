@@ -38,7 +38,7 @@ _Warning: If you create a rule from a tag page, you will not see the rule appear
 
 When you add the app to your store, ifshop will give you a 7 day trial period during which you have access to the full feature set. Before or after your trial period ends, you can easily begin a subscription by heading over to the Subscription page using the navigation drawer. This will ensure that your ifshop service will continue seamlessly.
 
-Upon subscription, you will receive a bill through Shopify for $30/month. While your subscription is active, you'll have access to the full feature set of ifshop.
+Upon subscription, you will be billed in your monthly Shopify payment. While your subscription is active, you'll have access to the full feature set of ifshop.
 
 If your free trial ends before you subscribe, the app will become read-only. This means:
 
