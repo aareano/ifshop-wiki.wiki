@@ -33,7 +33,6 @@ Event Classes
 Actions
 ===============
 - [[Modify A Value]]
-- [[Tagging]]
 - [[Email]]
 - [[Continue (a.k.a. Filter)]]
 
