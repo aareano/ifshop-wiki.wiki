@@ -1,3 +1,9 @@
+### v5, published 4/1/2017
+* Filter maintenance and improvement
+  * Time-based filtering is now possible with new liquid date filters.
+  * Filters are now more flexible and are available on more actions.
+  * Filters have better descriptions and cleaner input forms.
+
 ### v4, published 2/7/2017
 * Add support for custom email signatures
   * You can now send email from any email address you control, with the exception of public email providers (e.g. Gmail, Yahoo!, etc.)
