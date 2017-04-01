@@ -14,6 +14,7 @@ This drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/obje
 * `order.requires_shipping`
 * `order.shipping_method`
 * `order.shop`
+* `order.source_name`
 * `order.transaction`
 
 #### missing properties
@@ -67,6 +68,7 @@ The following properties are available in Shopify's email templates, but are not
 * [order.shipping_methods](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_methods)
 * [order.shipping_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordershipping_price)
 * [order.shop](https://github.com/aareano/ifshop-wiki/wiki/order#ordershop)
+* [order.source_name](https://github.com/aareano/ifshop-wiki/wiki/order#ordersource_name)
 * [order.subtotal_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordersubtotal_price)
 * [order.tags](https://github.com/aareano/ifshop-wiki/wiki/order#ordertags)
 * [order.tax_lines](https://github.com/aareano/ifshop-wiki/wiki/order#ordertax_lines)
@@ -442,6 +444,18 @@ Defined for the following events:
 * an order transaction is created
 
 Returns the shop drop.
+
+***
+
+#### `order.source_name`
+
+Returns the name of here the order originated. Orders created through official Shopify channel have possible values of
+* "web"
+* "pos"
+* "iphone"
+* "android"
+
+Orders created via the API may be assigned any other string, with the default of "api".
 
 ***
 
