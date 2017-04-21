@@ -4,7 +4,8 @@ This drop is corresponds to [Shopify's](https://help.shopify.com/themes/liquid/o
 _none_
 
 #### additional properties
-_none_
+
+* `customer.note`
 
 ***
 
@@ -19,6 +20,7 @@ _none_
 * [customer.last_name](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerlast_name)
 * [customer.last_order](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerlast_order)
 * [customer.name](https://github.com/aareano/ifshop-wiki/wiki/customer/#customername)
+* [customer.note](https://github.com/aareano/ifshop-wiki/wiki/customer/#customernote)
 * [customer.orders](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders)
 * [customer.orders_count](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders_count)
 * [customer.shop](https://github.com/aareano/ifshop-wiki/wiki/customer/#customershop)
@@ -114,6 +116,12 @@ Your last order was placed on: April 25, 2014 01:49PM
 #### `customer.name`
 
 Returns the full name of the customer.
+
+***
+
+#### `customer.note`
+
+Returns the note for the customer.
 
 ***
 
