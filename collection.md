@@ -129,9 +129,7 @@ _Output_
 
 #### `collection.products`
 
-Returns all of the products in a collection. You can show a maximum of 50 products per page.
-
-Use the paginate tag to choose how many products are shown per page.
+Returns all of the products in a collection.
 
 ***
 
