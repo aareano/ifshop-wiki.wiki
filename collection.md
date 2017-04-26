@@ -131,6 +131,20 @@ _Output_
 
 Returns all of the products in a collection.
 
+_Input_
+```html
+{% for product in collection.products %}
+    {{ product.title }}
+{% endfor %}
+```
+
+_Output_
+```html
+T-shirt
+Hammock
+Lawn Chair
+```
+
 ***
 
 #### `collection.products_count`
