@@ -1,3 +1,10 @@
+### v7, published 5/2/2017
+* Add the "Create a Refund" action
+  * Fix some minor filter and "Modify an Action" configuration details
+
+### v6, published 4/23/2017
+* Add the "Cancel an Order" action
+
 ### v5, published 4/1/2017
 * Filter maintenance and improvement
   * Time-based filtering is now possible with new liquid date filters.
