@@ -34,7 +34,12 @@ Actions
 ===============
 - [[Modify A Value]]
 - [[Email]]
-- [[Continue (a.k.a. Filter)]]
+- [[Only Continue If...]]
+- [[Create a Refund]]
+- [[Cancel the Order]]
+- [[Capture Payment]]
+- [[Archive Order]]
+- [[Unarchive Order]]
 
 Liquid Drops
 ===============
