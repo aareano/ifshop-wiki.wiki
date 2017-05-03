@@ -1,3 +1,8 @@
+### v8, published 5/3/2017
+* Add the "Capture Payment" action
+* Add the "Archive Order" action
+* Add the "Unarchive Order" action
+
 ### v7, published 5/2/2017
 * Add the "Create a Refund" action
   * Fix some minor filter and "Modify an Action" configuration details
