@@ -6,6 +6,7 @@ _none_
 #### additional properties
 
 * `customer.note`
+* `customer.state`
 
 ***
 
@@ -24,6 +25,7 @@ _none_
 * [customer.orders](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders)
 * [customer.orders_count](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerorders_count)
 * [customer.shop](https://github.com/aareano/ifshop-wiki/wiki/customer/#customershop)
+* [customer.state](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerstate)
 * [customer.tags](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertags)
 * [customer.total_spent](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertotal_spent)
 
@@ -161,6 +163,17 @@ Defined for the following events:
 * a customer is updated
 
 Returns the shop drop.
+
+***
+
+#### `customer.state`
+
+Returns the state of the customer's account in a shop. Valid states are:
+
+* `disabled`: customers are disabled by default until they are invited. Staff accounts can disable a customer's account at any time.
+* `invited`: the customer has been emailed an invite to create an account that saves their customer settings.
+* `enabled`: the customer accepted the email invite and created an account.
+* `declined`: the customer declined the email invite to create an account.
 
 ***
 
