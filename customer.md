@@ -7,6 +7,7 @@ _none_
 
 * `customer.note`
 * `customer.state`
+* `customer.tax_exempt`
 
 ***
 
@@ -27,6 +28,7 @@ _none_
 * [customer.shop](https://github.com/aareano/ifshop-wiki/wiki/customer/#customershop)
 * [customer.state](https://github.com/aareano/ifshop-wiki/wiki/customer/#customerstate)
 * [customer.tags](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertags)
+* [customer.tax_exempt](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertax_exempt)
 * [customer.total_spent](https://github.com/aareano/ifshop-wiki/wiki/customer/#customertotal_spent)
 
 ***
@@ -192,6 +194,12 @@ _Output_
 ```html
 wholesale regular-customer VIP
 ```
+
+***
+
+#### `customer.tax_exempt`
+
+Returns the `true` if the customer is tax exempt, otherwise `false`.
 
 ***
 
