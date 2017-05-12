@@ -1,10 +1,10 @@
 This drop **corresponds** to [Shopify's](https://help.shopify.com/themes/liquid/objects/cart)
 
 #### missing properties
-* `checkout.attributes`
+* `cart.attributes`
 
 #### additional properties
-* `checkout.shop`
+* `cart.shop`
 
 ***
 
