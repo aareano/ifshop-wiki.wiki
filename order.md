@@ -18,7 +18,8 @@ This drop corresponds to [Shopify's](https://help.shopify.com/themes/liquid/obje
 * `order.transaction`
 
 #### missing properties
-* `order.attributes`
+
+_none_
 
 #### missing [Shopify email properties](https://help.shopify.com/manual/sell-online/notifications/email-variables#order-fulfillment)
 The following properties are available in Shopify's email templates, but are not (yet) available in ifshop's email templates.
@@ -33,6 +34,7 @@ The following properties are available in Shopify's email templates, but are not
 
 ***
 
+* [order.attributes](https://github.com/aareano/ifshop-wiki/wiki/order#orderattributes)
 * [order.billing_address](https://github.com/aareano/ifshop-wiki/wiki/order#orderbilling_address)
 * [order.cancel_reason](https://github.com/aareano/ifshop-wiki/wiki/order#ordercancel_reason)
 * [order.cancel_reason_label](https://github.com/aareano/ifshop-wiki/wiki/order#ordercancel_reason_label)
@@ -76,6 +78,46 @@ The following properties are available in Shopify's email templates, but are not
 * [order.total_price](https://github.com/aareano/ifshop-wiki/wiki/order#ordertotal_price)
 * [order.transaction](https://github.com/aareano/ifshop-wiki/wiki/order#ordertransaction)
 * [order.transactions](https://github.com/aareano/ifshop-wiki/wiki/order#ordertransactions)
+
+***
+
+#### `order.attributes`
+
+Returns the custom cart attributes for the order, or an empty list if there aren't any.
+
+When you're looping through attributes, use any of the following access patterns to get the name of the attribute:
+
+* `{{ attribute.name }}`
+* `{{ attribute | first }}`
+
+
+Use any of the following access patterns to get the value of the attribute:
+
+
+* `{{ attribute.value }}`
+* `{{ attribute | last }}`
+* `{{ attribute.Name-Of-Attribute }}`
+* `{{ attribute["Name-Of-Attribute"] }}`
+
+_Input_
+```html
+{% if order.attributes %}
+  <p>Order notes:</p>
+  <ul>
+    {% for attribute in order.attributes %}
+      <li><strong>{{ attribute | first }}</strong>: {{ attribute | last }}</li>
+    {% endfor %}
+  </ul>
+{% endif %}
+```
+
+_Output_
+```html
+<p>Order notes:</p>
+<ul>
+  <li><strong>Message</strong>: I love your products! Thanks!</li>
+</ul>
+```
 
 ***
 
