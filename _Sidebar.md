@@ -14,6 +14,7 @@ ifshop
 Walkthroughs
 ===============
 - [[Tag order with attribute]]
+- [[Tag customer depending on email]]
 
 Event Classes
 ===============
