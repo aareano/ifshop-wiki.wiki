@@ -153,8 +153,6 @@ _Output_
 
 Returns the total number of orders a customer has placed.
 
-_Known bug_: `customer.orders_count` currently returns the number of _open_ (not cancelled or archived) orders, not the total order count.
-
 ***
 
 #### `customer.shop`
