@@ -15,6 +15,7 @@ Walkthroughs
 ===============
 - [[Tag order with attribute]]
 - [[Tag customer depending on email]]
+- [[Bulk edit products]]
 
 Event Classes
 ===============
