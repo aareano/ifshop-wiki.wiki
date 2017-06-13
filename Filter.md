@@ -1,1 +1,1 @@
-Head over [here](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#custom-conditions) to see custom filter examples.
+Head over [here](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#custom-conditions) to see custom filter examples.
