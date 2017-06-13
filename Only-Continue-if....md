@@ -1,3 +1,5 @@
+https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#custom-conditions
+
 This action is available for all event classes.
 
 This action acts as a filter for an action sequence. Add filters to this action just as you would to any other action, the difference is that instead of just moving on to the next action if the filters don't all pass, the ifshop will stop moving down action sequence and no more actions will be executed. If all of the filters do pass, the ifshop will proceed down the action sequence as normal.
@@ -17,21 +19,21 @@ This is a super cool feature. I'm glad you're here. Let's get started.
 
 Take a look at the examples below - mold them to fit your purpose, or send me a question with the in-app chat feature.
 
-* [an item product title equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-product-title-equals)
-* [an item product title contains](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-product-title-contains)
-* [an item vendor name equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-vendor-name-equals)
-* [an item vendor name contains](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-vendor-name-contains)
-* [an item price equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-price-equals)
-* [an item price is greater than](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-price-is-greater-than)
-* [an item quantity equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-quantity-equals)
-* [an item quantity is greater than](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#an-item-quantity-is-greater-than)
-* [all item product titles equal](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#all-item-product-titles-equal)
-* [the total price equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-total-price-equals)
-* [the total price is greater than](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-total-price-is-greater-than)
-* [the product tags contain all of these tags (case sensitive)](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-product-tags-contain-all-of-these-tags-case-sensitive)
-* [the product tags contain any of these tags (case sensitive)](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-product-tags-contain-any-of-these-tags-case-sensitive)
-* [the title equals](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-title-equals)
-* [the title contains](https://github.com/aareano/ifshop-wiki/wiki/Continue-%28a.k.a.-Filter%29#the-title-contains)
+* [an item product title equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-product-title-equals)
+* [an item product title contains](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-product-title-contains)
+* [an item vendor name equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-vendor-name-equals)
+* [an item vendor name contains](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-vendor-name-contains)
+* [an item price equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-price-equals)
+* [an item price is greater than](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-price-is-greater-than)
+* [an item quantity equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-quantity-equals)
+* [an item quantity is greater than](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#an-item-quantity-is-greater-than)
+* [all item product titles equal](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#all-item-product-titles-equal)
+* [the total price equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-total-price-equals)
+* [the total price is greater than](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-total-price-is-greater-than)
+* [the product tags contain all of these tags (case sensitive)](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-product-tags-contain-all-of-these-tags-case-sensitive)
+* [the product tags contain any of these tags (case sensitive)](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-product-tags-contain-any-of-these-tags-case-sensitive)
+* [the title equals](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-title-equals)
+* [the title contains](https://github.com/aareano/ifshop-wiki/wiki/Only-Continue-if...#the-title-contains)
 
 #### an item product title equals
 
