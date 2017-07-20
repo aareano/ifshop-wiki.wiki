@@ -3,7 +3,6 @@ These filters relate to creating and modifying JSON objects, in addition to [Sho
 ***
 
 * [`json_parse`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#json_parse)
-* [`json`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#json)
 * [`merge`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#merge)
 * [`set`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#set)
 * [`to_json`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#to_json)
@@ -22,24 +21,6 @@ _Input_
 _Output_
 ```html
 "{}"
-```
-
-***
-
-#### `json`
-
-Same as [Shopify's json filter](https://help.shopify.com/themes/liquid/filters/additional-filters#json), with the added functionality of converting paired arrays (e.g. `[["k1", "v1"], ["k2", "v2"], ["k3", "v3"]]`) into JSON objects (e.g. `{k1: "v1", k2: "v2, k3: "v3"}`).
-
-_Input_
-```html
-{% assign keys = "veg1, veg2, veg3" | split: ", " %}
-{% assign values = "broccoli, corn, tomatoes" | split: ", " %}
-{{ keys | zip: values | json | to_json }}
-```
-
-_Output_
-```html
-"{\"veg1\":\"broccoli\",\"veg2\":\"corn\",\"veg3\":\"tomatoes\"}"
 ```
 
 ***
