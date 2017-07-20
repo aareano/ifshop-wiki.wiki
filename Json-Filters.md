@@ -2,11 +2,11 @@ These filters relate to creating and modifying JSON objects, in addition to [Sho
 
 ***
 
-* [`json_parse`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#json_parse)
-* [`json`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#pop)
-* [`merge`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#merge)
-* [`set`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#set)
-* [`to_json`](https://github.com/aareano/ifshop-wiki/wiki/Array-Filters#pop)
+* [`json_parse`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#json_parse)
+* [`json`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#json)
+* [`merge`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#merge)
+* [`set`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#set)
+* [`to_json`](https://github.com/aareano/ifshop-wiki/wiki/Json-Filters#to_json)
 
 ***
 
