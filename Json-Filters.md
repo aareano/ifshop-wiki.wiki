@@ -15,7 +15,7 @@ Returns the JSON object represented by a string.
 
 _Input_
 ```html
-{{ "{}" | parse_json | to_json }}
+{{ "{}" | parse_json | json }}
 ```
 
 _Output_
