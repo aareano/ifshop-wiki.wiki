@@ -5,9 +5,6 @@ The email action is available for all events.
 Emails have 6 text fields:
 * **From**
   * This field is not editable - emails will always be sent from an ifshop address.
-* **Reply To**
-  * Address(es) in this field will receive reply-to or reply-all messages from the email recipient. If you're sending a customer an email, this should probably be your shop's customer-facing contact address or something similar.
-  * Try this: `{{ shop.email }}`
 * **To**
 * **Cc**
 * **Bcc**
